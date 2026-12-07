@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+.env*
+.DS_Store
+.claude/
+
+# The original CV PDF has a phone number and photo: keep it local, never publish it.
+Harshit_Sinha_CV.pdf
+
+# Working briefs, not part of the public repo
+BUILD_PROMPT.md
+DESIGN_REFERENCE.docx

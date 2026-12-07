@@ -1,0 +1,147 @@
+{
+  "name": "Harshit Sinha",
+  "first_name": "Harshit",
+  "headline": "Growth & monetisation · creator economy · key accounts & GTM",
+  "pitch": "Revenue, partnerships & AI agents, shipped.",
+  "intro": "Growth & monetisation operator: ~7 years across creator-economy SaaS and B2C edtech, most recently owning a ₹75Cr+ GMV category at Classplus. Now I build AI agents that do the heavy lifting. Each container in this port holds one.",
+  "summary": "Growth and monetisation operator with ~7 years across creator-economy SaaS and B2C edtech. Went from selling end to end to educators and creators to owning a ₹75Cr+ GMV category at Classplus, growing it through take-rate, pricing and upsell levers, including AI products built on the Gemini API, WhatsApp commerce and performance marketing for creators. Strong at turning customer conversations into personas, offers and GTM plays, with hands-on international selling in the Middle East. PGP candidate at Mesa School of Business.",
+  "open_to": "Open to revenue, partnerships, Founder's Office and growth roles in India and the UAE.",
+  "contact_html": "Got a <em>revenue</em> problem?",
+  "contact_line": "Hiring for revenue, partnerships, Founder's Office or growth, in India or the UAE? Let's talk.",
+  "location_line": "Bengaluru (Mesa School of Business) and Delhi, India",
+  "email": "harshitsinha@gmail.com",
+  "linkedin": "",
+  "cal_link": "",
+  "cv_pdf": "",
+  "site_url": "",
+  "posthog_key": "",
+  "posthog_host": "https://us.i.posthog.com",
+  "stats": [
+    { "value": "₹75Cr+", "label": "annual GMV portfolio owned" },
+    { "value": "100+", "label": "priority creator accounts" },
+    { "value": "25%+", "label": "YoY category GMV growth" },
+    { "value": "~7 yrs", "label": "creator economy & edtech" }
+  ],
+  "timeline": [
+    { "when": "2021 – now", "org": "Classplus", "role": "Senior Key Account Manager, Academics", "line": "Take rate, pricing & upsell; AI product GTM; took the platform to independent creators" },
+    { "when": "2021", "org": "PlanetSpark", "role": "Asst. Manager, International Sales", "line": "B2C subscriptions in the Middle East" },
+    { "when": "2019 – 21", "org": "WhiteHat Jr / Byju's Future School", "role": "Sales Manager", "line": "High-ticket coding programmes" },
+    { "when": "Class of 2027", "org": "Mesa School of Business", "role": "PGP, Cohort IV", "line": "B.Tech, Manipal University Jaipur (2019)" }
+  ],
+  "experience": [
+    {
+      "org": "Classplus",
+      "role": "Senior Key Account Manager – Academics (Central & State Exams)",
+      "dates": "12/2021 – present",
+      "place": "Noida",
+      "about": "Creator-economy platform that lets educators launch their own white-labelled learning apps. Earns a SaaS/setup fee plus a take rate on every course sold, so creator GMV growth drives Classplus revenue.",
+      "points": [
+        "Own a portfolio of 100+ priority creators driving ₹75Cr+ annual GMV across central and state exam categories; accountable for GMV growth, retention and revenue per account.",
+        "Lifted take rate and revenue per creator by upselling an add-on stack: WhatsApp API-based selling and re-engagement, performance-marketing campaigns run for creators, and white-labelled test series, ebooks and content from Testbook (Classplus-acquired) that creators resold under their own brand.",
+        "Drove creator adoption of AI products: an AI doubt solver for students, and Books AI, where the educator's own books are the knowledge base and the Gemini API answers student doubts on that content.",
+        "New project – Funda (Classplus's learning app of 60-second Hinglish videos on earning skills, spoken English, sarkari jobs and stock market): worked on content and scripts for spoken English, one of the biggest skill categories for monetisation; acquired English-vertical educators from central and state exam categories to supply learning content on a flat-fee delivery model.",
+        "Ran pricing experiments (bundles, tiered subscriptions, cohort promotions) that opened new revenue lines and grew category GMV 25%+ YoY with higher ARPU; fed creator feedback to Product to shape these launches.",
+        "Built account-health dashboards (enrolments, renewals, GMV pacing) to flag at-risk creators early and trigger retention plays, reducing category churn."
+      ]
+    },
+    {
+      "org": "Classplus",
+      "role": "Category Expansion – Creator Economy (Sales)",
+      "dates": "",
+      "place": "Noida",
+      "about": "",
+      "points": [
+        "Took Classplus beyond coaching institutes into the creator-economy segment, running the full sales cycle for independent educators and creators: prospecting, demo, pricing negotiation, closure and onboarding to first launch.",
+        "Profiled creators by niche, audience size and monetisation readiness to sharpen targeting, pitch and offer; wrote onboarding SOPs and pricing/promo playbooks that standardised launches."
+      ]
+    },
+    {
+      "org": "PlanetSpark",
+      "role": "Assistant Manager – International Sales",
+      "dates": "01/2021 – 12/2021",
+      "place": "Gurugram",
+      "about": "Kids' communication-skills edtech selling live-class subscriptions in India and abroad.",
+      "points": [
+        "Drove B2C subscription sales in the Middle East market, adapting pitch, pricing conversations and follow-ups to Gulf-based customers and time zones.",
+        "Managed end-to-end cycles for subscriptions and high-ticket courses, consistently beating targets and maximising CLV."
+      ]
+    },
+    {
+      "org": "Byju's Future School / WhiteHat Jr",
+      "role": "Sales Manager",
+      "dates": "12/2019 – 01/2021",
+      "place": "Mumbai",
+      "about": "Online coding programs for kids, sold as high-ticket courses to parents.",
+      "points": [
+        "Sold high-ticket coding programs to largely non-technical buyers through consultative selling, translating a technical product into clear outcomes; beat monthly and quarterly targets.",
+        "Negotiated deals and bundles that raised average transaction value."
+      ]
+    }
+  ],
+  "education": [
+    { "school": "Mesa School of Business, Bengaluru", "what": "Post Graduate Programme (PGP), Cohort IV", "when": "Batch of 2027" },
+    { "school": "Manipal University Jaipur", "what": "B.Tech, Computer & Communication", "when": "2019" },
+    { "school": "Delhi Public School, Noida", "what": "XII, CBSE, Science", "when": "2015" }
+  ],
+  "certificates": ["Global Leadership, King's College London"],
+  "interests": ["Automobiles", "Photography", "F1", "Technology"],
+  "skills": [
+    "GTM & new segment expansion",
+    "Pricing & monetisation (take rate, tiers, bundles)",
+    "AI product GTM (Doubt Solver, Books AI)",
+    "Performance & WhatsApp marketing",
+    "Key account management & full-cycle sales",
+    "Customer discovery & persona mapping",
+    "Cross-functional product collaboration",
+    "International markets (Middle East)"
+  ],
+  "toolkit": ["Claude Code", "Gemini API", "Next.js", "Postgres / Neon", "Vercel", "Python", "SQL", "WhatsApp commerce", "Pricing & monetisation"],
+  "how_i_work": [
+    { "t": "Find the revenue leak", "d": "Start from a number I have chased myself: overdue money, partners who never activate, reps on the wrong road, stock-outs." },
+    { "t": "Build the smallest agent that fixes it", "d": "Real public data, a plain baseline to beat, and AI only where it earns its place." },
+    { "t": "Measure it honestly", "d": "Targets set before results, red-teams and fact checks, and the misses left in." },
+    { "t": "Ship and iterate", "d": "Runs with zero keys first; WhatsApp, Slack, email and voice switch on when the keys go in." }
+  ],
+  "lenses": [
+    {
+      "id": "revenue",
+      "label": "Revenue / Sales",
+      "short": "revenue roles",
+      "builds": ["duekind", "beatplan", "flywheel"],
+      "hook": "I've carried a number for ~7 years, from high-ticket B2C sales to a ₹75Cr+ GMV creator portfolio. These are the revenue tools I'd want on my own team.",
+      "contact_html": "Got a <em>revenue</em> problem?"
+    },
+    {
+      "id": "partnerships",
+      "label": "Partnerships",
+      "short": "partnerships roles",
+      "builds": ["flywheel", "beatplan"],
+      "hook": "I own 100+ priority creator partners at Classplus and took the platform from coaching institutes to independent creators. Flywheel is the partner engine I'd build for your team.",
+      "contact_html": "Got a <em>partner</em> problem?"
+    },
+    {
+      "id": "founders-office",
+      "label": "Founder's Office",
+      "short": "Founder's Office roles",
+      "builds": ["beatplan", "shelfsense", "duekind"],
+      "hook": "I've run pricing experiments, launch playbooks and a new-segment expansion end to end. BeatPlan sizes a Gulf launch; ShelfSense turns the weekly ops call into one screen.",
+      "contact_html": "Got a <em>messy</em> problem?"
+    },
+    {
+      "id": "growth",
+      "label": "Growth",
+      "short": "growth roles",
+      "builds": ["flywheel", "shelfsense"],
+      "hook": "I grew a ₹75Cr+ GMV category 25%+ YoY through take-rate, pricing and upsell levers. Flywheel shows where new partners stall and runs the nudges.",
+      "contact_html": "Got a <em>growth</em> problem?"
+    },
+    {
+      "id": "ai",
+      "label": "AI / Tech",
+      "short": "AI and tech roles",
+      "builds": ["duekind", "shelfsense", "beatplan", "flywheel"],
+      "hook": "I took AI products to market at Classplus (an AI doubt solver, Books AI on the Gemini API). Now I build agents with guardrails, red-teams and honest evals.",
+      "contact_html": "Got a <em>manual</em> process?"
+    }
+  ]
+}

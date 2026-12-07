@@ -1,0 +1,16 @@
+{
+  "name": "harshit-port",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HARSHIT'S PORT: a one-page hiring portfolio. Revenue, partnerships & AI agents, shipped.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build:page": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "ship": "npm run build:page && vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

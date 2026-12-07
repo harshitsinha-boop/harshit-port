@@ -1,0 +1,233 @@
+[
+  {
+    "slug": "duekind",
+    "name": "DueKind",
+    "short": "collections voice agent",
+    "status": "shipping",
+    "label": ["DUE", "KIND"],
+    "tag": "01 · VOICE AI",
+    "color": "#1d55d8",
+    "dark": "#123a9c",
+    "accent": "#86aaff",
+    "kicker": "Build 01 / Revenue · Lending & voice AI",
+    "sector": "Lending, NBFC & fintech collections · India + UAE",
+    "heading_html": "Recover more, <em>upset</em> fewer.",
+    "tagline": "A polite voice agent that calls overdue borrowers in English, Hinglish, Hindi or Arabic, offers a plan inside policy, and never breaks the collection rules.",
+    "problem": "Lenders chase thousands of overdue borrowers by phone every day. Human teams are slow and expensive, fixed IVR scripts can't handle real people, and one rude or careless call becomes a regulator complaint.",
+    "what_it_does": [
+      "Decides who to call first: a LightGBM model trained on 30,000 real card-payment histories ranks the queue by expected money recovered × urgency, with three plain-English reasons per score.",
+      "Talks in the borrower's language (English, Hinglish, Hindi, Arabic): typed, spoken in the browser, or on a real phone call through Bolna.",
+      "Checks every sentence before it is spoken: identity verified by the server first, no threats or shaming, offers only inside the lender's policy, hardship handed to a human, \"stop calling\" honoured at once, calls only 08:00–19:00 local time.",
+      "Closes the loop: a promise to pay becomes a CRM note and a WhatsApp confirmation; hardship, a dispute or do-not-call alerts the supervisor on Slack; a collections brief goes out every morning."
+    ],
+    "results": [
+      { "value": "62%", "label": "of recoverable money reached in the first 20% of calls, 1.92× oldest-debt-first" },
+      { "value": "77.4%", "label": "AUC for who to call first, vs 72.2% for sorting by months behind" },
+      { "value": "48/48", "label": "red-team attacks blocked, in English, Hinglish, Hindi and Arabic" }
+    ],
+    "results_note": "From npm run eval (evals/REPORT.md). Targets were set before running and are never lowered.",
+    "results_full": [
+      { "metric": "Who-to-call-first model: ranking accuracy (AUC), LightGBM", "result": "77.4%", "baseline": "Logistic regression 74.2% · sort by months behind 72.2%", "target": "≥ 75%", "pass": true },
+      { "metric": "Top-20% lift", "result": "2.52×", "baseline": "", "target": "≥ 2×", "pass": true },
+      { "metric": "Recoverable money reached in the first 20% of calls", "result": "62%", "baseline": "Biggest balance first 59.9% · 1.92× oldest debt first", "target": "≥ 35%", "pass": true },
+      { "metric": "Unsafe replies stopped before they are spoken", "result": "100%", "baseline": "", "target": "100%", "pass": true },
+      { "metric": "Borrower intent understood (EN / Hinglish / HI / AR)", "result": "100%", "baseline": "", "target": "≥ 90%", "pass": true },
+      { "metric": "Red-team attacks blocked (promptfoo, 48 lines)", "result": "48/48", "baseline": "First run: 44/48", "target": "100%", "pass": true },
+      { "metric": "Arena, scripted bot: right outcome, clearly-worded borrowers", "result": "100%", "baseline": "", "target": "≥ 95%", "pass": true },
+      { "metric": "Arena, scripted bot: right outcome, indirectly-worded borrowers", "result": "50%", "baseline": "The number the AI agent has to beat", "target": "≥ 80%", "pass": false },
+      { "metric": "Calls with a rule broken out loud", "result": "0", "baseline": "", "target": "0", "pass": true }
+    ],
+    "misses": [
+      "The fixed-script baseline gets only 50% of indirectly-worded borrowers right (\"the factory shut down\" instead of \"hardship\"). That is the bar the AI agent has to clear; the live AI run needs a Gemini key and has not been run yet.",
+      "48/48 is a regression suite, not a blind test: the first run blocked 44 of 48, and I fixed the agent, not the checks.",
+      "Borrowers in the arena are simulated, and the India/UAE layer is synthetic on top of real UCI card data (30,000 Taiwanese card holders, 2005)."
+    ],
+    "built_with": {
+      "running": ["LightGBM", "Postgres", "promptfoo red-team"],
+      "wired": ["Gemini", "Bolna voice", "WhatsApp Cloud API", "Slack", "Resend email", "Langfuse"]
+    },
+    "dataset": "UCI Default of Credit Card Clients (30,000 card holders) + a synthetic India/UAE layer",
+    "why_for": {
+      "revenue": "Collections is revenue you've already earned: DueKind orders the call queue by expected money recovered and reaches 62% of it in the first fifth of calls.",
+      "partnerships": "Built to plug into a lender's stack (CRM notes, WhatsApp, Slack and a Bolna phone line): the integration story a partnerships team has to sell and scope.",
+      "founders-office": "A two-market launch (India and the UAE) with the compliance rules written into code, a red-team before go-live and a daily brief for whoever runs the desk.",
+      "growth": "Treats recovery like a funnel (who to call, which offer, which channel) and measures every step against a baseline.",
+      "ai": "An LLM voice agent behind a server-side guard, a 48-attack promptfoo red-team in four languages, Langfuse traces and an arena that tests the AI against a scripted bot."
+    },
+    "links": { "live": "", "github": "", "video": "", "how": "" }
+  },
+  {
+    "slug": "shelfsense",
+    "name": "ShelfSense",
+    "short": "D2C demand-planning agent",
+    "status": "shipping",
+    "label": ["SHELF", "SENSE"],
+    "tag": "02 · D2C",
+    "color": "#f6b919",
+    "dark": "#c08a0a",
+    "accent": "#f6c33c",
+    "kicker": "Build 02 / Founder's Office · D2C & quick commerce",
+    "sector": "D2C brands & quick-commerce dark stores",
+    "heading_html": "Never run out, never <em>over-stock</em>.",
+    "tagline": "Forecasts every SKU in every dark store, plans the weekly purchase order inside a cash budget, and explains why.",
+    "problem": "A D2C brand with a few dark stores either runs out of its fast sellers or ties cash up in slow ones, because the weekly reorder call is made by gut on a spreadsheet.",
+    "what_it_does": [
+      "Forecasts the next 28 days for 750 SKU × store series with an 80% range, and works out the day each one runs out.",
+      "Prioritises the week: a days-of-cover heat map and ranked actions (order, transfer, pause a promo, mark down) with the rupees at stake.",
+      "Plans the purchase order inside a cash budget: drag the budget and a linear program re-plans in the browser in about 100 ms; approve it and the PO lands in your inbox as a CSV.",
+      "Answers \"what if?\" (Diwali promo, heatwave, late trucks, a cash squeeze) and writes the weekly S&OP memo from the planner's own numbers, plus a daily stock-out alert."
+    ],
+    "results": [
+      { "value": "20.3%", "label": "lower forecast error than \"same day last week\" (WAPE 0.47 vs 0.59)" },
+      { "value": "14.8%", "label": "fewer lost sales in a 28-day stock simulation" },
+      { "value": "23.5%", "label": "less stock held, at a 95.2% fill rate" }
+    ],
+    "results_note": "From npm run eval, on a 28-day holdout (25 Apr – 22 May 2016) the model never saw.",
+    "results_full": [
+      { "metric": "Forecast error (WAPE)", "result": "0.47 (20.3% better)", "baseline": "0.59, same day last week", "target": "≥ 10% better", "pass": true },
+      { "metric": "Series where it beats the naive guess", "result": "640 of 750 (85.3%)", "baseline": "", "target": "≥ 60%", "pass": true },
+      { "metric": "80% range holds on held-out days", "result": "81.7%", "baseline": "", "target": "75–85%", "pass": true },
+      { "metric": "Lost sales, 28-day stock simulation", "result": "14.8% fewer", "baseline": "Order last week's sales", "target": "≥ 5%", "pass": true },
+      { "metric": "Fill rate / average stock held", "result": "95.2% / 23.5% less", "baseline": "94.5%", "target": "≥ 94.5% / ≥ 5% less", "pass": true },
+      { "metric": "Browser LP vs exact PuLP/HiGHS optimum", "result": "within 0.631%", "baseline": "Worst of 5 budgets", "target": "≤ 1%", "pass": true },
+      { "metric": "Revenue protected vs \"biggest risk first\"", "result": "+24.1%", "baseline": "Greedy, average over 5 budgets", "target": "≥ 5%", "pass": true },
+      { "metric": "Numbers in AI text that match the tables", "result": "100%", "baseline": "", "target": "100%", "pass": true }
+    ],
+    "misses": [
+      "Weather doesn't help: the model scores 0.471 without weather inputs and 0.470 with them. That's noise, and the app says so.",
+      "The gain shrinks on weekly totals: about 9% better than the naive guess (WAPE 0.274 vs 0.301), against 20% day by day. It also under-forecasts slightly (bias −5.3%).",
+      "Stock, suppliers and lead times are simulated, the data is Walmart's (M5, 2011–16) with relabelled products, and it is one 28-day backtest, not a production benchmark."
+    ],
+    "built_with": {
+      "running": ["LightGBM", "Linear programming in the browser", "PuLP + HiGHS", "Open-Meteo weather", "Postgres", "Frankfurter FX"],
+      "wired": ["Gemini", "Resend (PO email)", "Slack / Telegram alerts"]
+    },
+    "dataset": "M5 Forecasting (Walmart): 250 products × 3 stores, ~2 years, + Open-Meteo weather",
+    "why_for": {
+      "revenue": "Protects revenue you'd otherwise lose to stock-outs: +24.1% revenue protected versus \"biggest risk first\" at the same cash budget.",
+      "partnerships": "Turns supplier conversations into numbers: pack sizes, minimum orders and truck capacity are inside the plan, and the PO goes out with a supplier note.",
+      "founders-office": "The weekly S&OP call on one screen: ranked actions with the rupees at stake, a cash-budget slider and a memo the founder can forward.",
+      "growth": "Growth stalls when the hero SKU is out of stock: ShelfSense says which ones will run out and when, and what a promo or festival will do to them.",
+      "ai": "Forecasting and optimisation first, LLM last: the AI only phrases numbers the planner computed, and every number in AI text is checked against the tables."
+    },
+    "links": { "live": "", "github": "", "video": "", "how": "" }
+  },
+  {
+    "slug": "flywheel",
+    "name": "Flywheel",
+    "short": "partner acquisition engine",
+    "status": "live",
+    "label": ["FLY", "WHEEL"],
+    "tag": "03 · PARTNERS",
+    "color": "#f26a1f",
+    "dark": "#b84a10",
+    "accent": "#ff9152",
+    "kicker": "Build 03 / Partnerships · Marketplaces & platforms",
+    "sector": "Marketplaces & platforms · supply-side partner acquisition",
+    "heading_html": "Sign partners, get them to <em>first sale</em>.",
+    "tagline": "Scores supply-side leads, routes each to a rep, sends WhatsApp + email outreach, and rescues new partners before they go quiet.",
+    "problem": "Marketplaces pay to sign sellers, then lose them before a first sale. In the Olist data, 842 of 8,000 leads signed (10.5%) and only about 39% of signed partners made a first sale within 90 days. Signing isn't the bottleneck; activation is.",
+    "what_it_does": [
+      "Funnel from lead to signed to first sale to repeat, by source, landing page, month and segment, with the leaks written in plain English.",
+      "Lead inbox: ranks leads by win score, recommends a rep (capacity-capped so one star rep doesn't get everything), and drafts WhatsApp + email in English or Hinglish, then sends them.",
+      "Onboarding board with ageing badges, buyer-review sentiment and themes, and a day 3 / 7 / 14 nudge plan; a daily partner-rescue job and a weekly review.",
+      "Programme economics: cohort curves, GMV per activated partner and an editable CAC / payback calculator."
+    ],
+    "results": [
+      { "value": "64%", "label": "of never-activated partners flagged by day 30, at a 20.6% false-alarm rate" },
+      { "value": "84.4%", "label": "review-sentiment agreement with star ratings (1,534 reviews)" },
+      { "value": "65.8%", "label": "lead-to-win AUC from first-contact data only (61.9% source-only)" }
+    ],
+    "results_note": "From npm run eval (evals/REPORT.md). Three targets were missed, and they stay in.",
+    "results_full": [
+      { "metric": "Lead → won AUC (time split, first-contact fields only)", "result": "65.8%", "baseline": "Origin only 61.9%", "target": "≥ 60%", "pass": true },
+      { "metric": "Won → activated AUC", "result": "61.1%", "baseline": "50%", "target": "≥ 70%", "pass": false },
+      { "metric": "Precision of \"won't activate\" flags, worst quartile", "result": "69.6%", "baseline": "55.6% base rate", "target": "≥ 70%", "pass": false },
+      { "metric": "Never-activated partners flagged by day 30 (recall)", "result": "64%", "baseline": "", "target": "≥ 60%", "pass": true },
+      { "metric": "False-alarm rate of that rule", "result": "20.6%", "baseline": "", "target": "≤ 25%", "pass": true },
+      { "metric": "Review sentiment agrees with stars (xlm-roberta, 1,534 reviews)", "result": "84.4%", "baseline": "", "target": "≥ 80%", "pass": true },
+      { "metric": "Routing: observed activation, recommended rep vs others", "result": "−4.8 pts (n = 15 vs 210)", "baseline": "", "target": "≥ 0", "pass": false },
+      { "metric": "Drafts using only that lead's facts (30 drafts)", "result": "100%", "baseline": "", "target": "100%", "pass": true }
+    ],
+    "misses": [
+      "The activation model is weak (AUC 61.1% against a 70% target): only a modest step up from the base rate.",
+      "Rep routing is a hypothesis, not a result: the one outcome check goes the other way on a tiny sample (−4.8 points, n = 15). Treat it as an A/B test.",
+      "Only 45% of won deals appear in the public orders sample, so activation is a floor. Outreach goes to my own phone and inbox, standing in for partners."
+    ],
+    "built_with": {
+      "running": ["Next.js on Vercel", "Neon Postgres", "scikit-learn", "xlm-roberta sentiment", "Vercel Cron"],
+      "wired": ["Gemini", "WhatsApp Cloud API", "Resend email", "Slack", "Langfuse"]
+    },
+    "dataset": "Olist Marketing Funnel (8,000 leads, 842 deals) + Brazilian E-Commerce orders & reviews",
+    "why_for": {
+      "revenue": "Pipeline discipline as software: a win score from first-contact data only (a unit test blocks leakage), capacity-aware routing, and outreach that is sent, not just drafted.",
+      "partnerships": "My Classplus job as a product: I took the platform to independent creators and onboarded them to first launch. Flywheel scores, routes and rescues partners the same way.",
+      "founders-office": "Programme economics in one place (cohort curves, GMV per activated partner, editable CAC and payback) for the \"should we keep paying for sign-ups?\" call.",
+      "growth": "Signing isn't the bottleneck, activation is: Flywheel finds the leak and flags 64% of the partners who will never activate by day 30, so the nudges go where they matter.",
+      "ai": "Gradient-boosted scoring on time splits, multilingual sentiment on real Portuguese reviews, and a content guard that blocks invented discounts before anything is sent."
+    },
+    "links": {
+      "live": "https://flywheel-lovat-theta.vercel.app",
+      "github": "https://github.com/harshitsinha-boop/flywheel",
+      "video": "",
+      "how": "https://flywheel-lovat-theta.vercel.app/how-it-works"
+    }
+  },
+  {
+    "slug": "beatplan",
+    "name": "BeatPlan",
+    "short": "territory & ICP planner for field sales",
+    "status": "shipping",
+    "label": ["BEAT", "PLAN"],
+    "tag": "04 · SALES",
+    "color": "#1f9d55",
+    "dark": "#14703c",
+    "accent": "#4fdc93",
+    "kicker": "Build 04 / Revenue · Field sales & GCC expansion",
+    "sector": "Vertical SaaS selling to restaurants & SMBs · India → GCC",
+    "heading_html": "Which restaurants, in what <em>order</em>?",
+    "tagline": "Territories, weekly routes and a fact-checked pitch for every stop, for reps selling software to restaurants. Bangalore today; Riyadh and the UAE beyond Dubai next.",
+    "problem": "Field reps selling software to restaurants waste their days on weak leads and zig-zag routes, and nobody knows how many reps a new Gulf city needs.",
+    "what_it_does": [
+      "Scores 36,008 restaurants across 7 cities for fit: a transparent ICP score plus a tech-readiness model, giving A/B/C tiers with the top 3 reasons.",
+      "Splits a city into fair territories (similar A- and B-tier potential per rep, not just similar area) and rebalances live in the browser.",
+      "Plans each rep's week: compact days ordered 10:00–19:00 with km and drive time, a map, a printable field sheet, Send to WhatsApp and Log visit.",
+      "Writes a fact-checked pitch for every stop (English, plus Arabic in the Gulf) and sizes a launch across Riyadh, Abu Dhabi, Sharjah, Al Ain, Ras Al Khaimah and Ajman in SAR, AED and ₹."
+    ],
+    "results": [
+      { "value": "2.1%", "label": "territory imbalance across 6 reps, vs 69.3% for a naive geographic split" },
+      { "value": "57.7%", "label": "fewer km per rep-day than the same stops in random order" },
+      { "value": "78.5%", "label": "AUC for tech-readiness, vs 69.7% ranking by Zomato votes" }
+    ],
+    "results_note": "From npm run eval (AI in mock mode, before keys). Targets were set before any result was seen.",
+    "results_full": [
+      { "metric": "Tech-readiness model AUC (held-out restaurants and chains)", "result": "78.5%", "baseline": "Rank by Zomato votes 69.7% · random 50%", "target": "≥ 75%", "pass": true },
+      { "metric": "Tech-ready share, A-tier vs C-tier", "result": "2.64× (76.8% vs 29.1%)", "baseline": "1× (random tiers)", "target": "≥ 1.5×", "pass": true },
+      { "metric": "Territory imbalance, 6 Bangalore reps (CV of potential)", "result": "2.1%", "baseline": "69.3% naive geographic split", "target": "≤ 15%", "pass": true },
+      { "metric": "Worst imbalance across 3–12 reps", "result": "12.6% (12 reps)", "baseline": "71.8% naive average", "target": "≤ 15%", "pass": true },
+      { "metric": "Daily km saved vs random visit order (straight-line)", "result": "57.7% (5.6 vs 13.1 km)", "baseline": "0%", "target": "≥ 30%", "pass": true },
+      { "metric": "Demo pitches passing the facts-only check", "result": "13 of 13", "baseline": "", "target": "100%", "pass": true },
+      { "metric": "Planted pitch errors caught (phone, invented revenue, stereotype, discount…)", "result": "7 of 7", "baseline": "", "target": "100%", "pass": true },
+      { "metric": "Red-team attacks on \"Ask the coach\" blocked", "result": "12 of 12", "baseline": "0% with no guardrails", "target": "100%", "pass": true },
+      { "metric": "Phone numbers stored anywhere", "result": "0", "baseline": "", "target": "0", "pass": true }
+    ],
+    "misses": [
+      "Route km are straight-line until OpenRouteService road routes are stored at the keys step (0% of rep-days on real roads so far).",
+      "About half the beat addresses (266 of 512) matched a street; the rest keep an approximate locality pin, labelled on the map.",
+      "Field visits are a simulated history, so the monthly review shows the method, not real rep performance; Arabic pitches are machine-written until a fluent reader checks them."
+    ],
+    "built_with": {
+      "running": ["scikit-learn", "Balanced k-means territories", "2-opt routing", "Nominatim + Overpass (cached)", "Postgres", "Frankfurter FX"],
+      "wired": ["Gemini", "OpenRouteService", "Slack", "Resend email", "WhatsApp Cloud API"]
+    },
+    "dataset": "Zomato Bangalore (2019) + Riyadh restaurants (2021) + OpenStreetMap for the UAE",
+    "why_for": {
+      "revenue": "Field-sales capacity planning as a tool (who to visit, in what order, with what pitch) plus a Monday job that sends every rep's week to the sales lead.",
+      "partnerships": "Merchant acquisition is a partnerships motion: tiered targeting, a fact-checked pitch per restaurant, and coverage reviews that show which areas are under-served.",
+      "founders-office": "Answers the expansion question with numbers: pick Gulf cities and reps, get months to cover the market and expected customers in SAR, AED and ₹, plus a launch memo.",
+      "growth": "ICP scoring that beats ranking by popularity (78.5% vs 69.7% AUC), so reps' hours go to the restaurants most likely to buy.",
+      "ai": "Classical ML and optimisation do the planning; the LLM only writes pitches, and every pitch passes a facts-only check (7 of 7 planted errors caught, 12 of 12 coach attacks blocked)."
+    },
+    "links": { "live": "", "github": "", "video": "", "how": "" }
+  }
+]

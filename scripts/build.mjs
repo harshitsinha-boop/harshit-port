@@ -26,7 +26,8 @@ const isStr = v => typeof v === 'string' && v.trim() !== '';
 const isArr = v => Array.isArray(v) && v.length > 0;
 const HEX = /^#[0-9a-f]{6}$/i;
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
-const RESERVED = new Set(['portfolio', 'about', 'contact', 'quick', 'hello', 'port', 'cv', 'say-hello', 'work']);
+const RESERVED = new Set(['portfolio', 'about', 'contact', 'quick', 'hello', 'port', 'cv', 'say-hello', 'work',
+  'intro', 'top', 'tunnel', 'builds', 'experience', 'site', 'chrome']);
 
 function needStr(obj, keys, where) { for (const k of keys) if (!isStr(obj?.[k])) err(`${where}: "${k}" is missing or empty`); }
 function needArr(obj, keys, where) { for (const k of keys) if (!isArr(obj?.[k])) err(`${where}: "${k}" must be a non-empty list`); }
@@ -79,7 +80,7 @@ if (builds) {
     for (const k of ['color', 'dark', 'accent']) if (isStr(b[k]) && !HEX.test(b[k])) err(`${W}: ${k} must be a #rrggbb colour`);
     onlyEm(b.heading_html, `${W} heading_html`);
     (b.results || []).forEach((r, j) => needStr(r, ['value', 'label'], `${W} results[${j}]`));
-    if (isArr(b.results) && b.results.length !== 3) warn(`${W}: results should have exactly 3 stat blocks (has ${b.results.length}); the container shows the first 3`);
+    if (isArr(b.results) && b.results.length !== 3) warn(`${W}: results should have exactly 3 stat blocks (has ${b.results.length}); the build section shows the first 3`);
     (b.results_full || []).forEach((r, j) => {
       needStr(r, ['metric', 'result', 'target'], `${W} results_full[${j}]`);
       if (typeof r.pass !== 'boolean') err(`${W} results_full[${j}]: "pass" must be true or false`);
@@ -108,8 +109,6 @@ if (profile && builds) {
   for (const b of builds) for (const l of profile.lenses || []) {
     if (!b.why_for || !isStr(b.why_for[l.id])) warn(`builds.json ${b.slug}: no why_for line for the "${l.id}" lens`);
   }
-  const n = builds.length + 3;
-  if (n !== 7 && n !== 8) warn(`${n} containers: pile positions are only hand-tuned for 7 or 8, so the rest are laid out automatically`);
 }
 
 /* ---------------- rendering helpers ---------------- */
@@ -203,7 +202,7 @@ function renderMeta(p, bs) {
     `<meta property="og:image" content="${esc(img)}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
-    `<meta property="og:image:alt" content="${esc(`${p.first_name}'s port: colourful shipping containers on a blue background, one lifted by a white crane claw`)}">`,
+    `<meta property="og:image:alt" content="${esc(`${p.first_name}'s port: "Hi, I'm ${p.first_name}." in white serif type on a blue sky above a bank of clouds`)}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     `<meta name="twitter:title" content="${esc(title)}">`,
     `<meta name="twitter:description" content="${esc(desc)}">`,
@@ -235,10 +234,10 @@ function finish() {
   for (const w of warnings) console.warn(`  warn  ${w}`);
   for (const e of errors) console.error(`  ERROR ${e}`);
   if (errors.length) { console.error(`\n✗ ${errors.length} error(s). Nothing was written.`); process.exit(1); }
-  if (CHECK) { console.log(`✓ data OK: ${builds.length} builds, ${builds.length + 3} containers, ${profile.lenses.length} lenses${warnings.length ? `, ${warnings.length} warning(s)` : ''}`); process.exit(0); }
+  if (CHECK) { console.log(`✓ data OK: ${builds.length} builds, ${profile.lenses.length} lenses${warnings.length ? `, ${warnings.length} warning(s)` : ''}`); process.exit(0); }
   const blocks = {
     META: renderMeta(profile, builds),
-    TITLE: `<h1 class="sr">${esc(profile.name)} · ${esc(profile.pitch)}</h1>`,
+    TITLE: `<h1 id="hello-title" tabindex="-1">Hi, I'm <em>${esc(profile.first_name || profile.name)}</em>.<span class="sr"> ${esc(profile.name)} · ${esc(profile.pitch)}</span></h1>`,
     QUICK: renderQuick(profile, builds),
     DATA: renderData(profile, builds),
   };
@@ -247,5 +246,5 @@ function finish() {
     out = out.replace(new RegExp(`<!-- ${m}:START -->[\\s\\S]*?<!-- ${m}:END -->`), () => `<!-- ${m}:START -->\n${body}\n<!-- ${m}:END -->`);
   }
   if (out !== html) writeFileSync(indexPath, out);
-  console.log(`✓ index.html ${out !== html ? 'updated' : 'already up to date'}: ${builds.length} builds, ${builds.length + 3} containers${warnings.length ? `, ${warnings.length} warning(s)` : ''}`);
+  console.log(`✓ index.html ${out !== html ? 'updated' : 'already up to date'}: ${builds.length} builds${warnings.length ? `, ${warnings.length} warning(s)` : ''}`);
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>document.documentElement.className = 'js';</script>
+<script>document.documentElement.className = 'js' + ((function () { try { return localStorage.getItem('port-theme') === 'night'; } catch (e) { return false; } })() ? ' night' : '');</script>
 <!-- META:START -->
 <title>Harshit Sinha · Revenue, partnerships &amp; AI agents, shipped.</title>
 <meta name="description" content="Harshit Sinha: Growth &amp; monetisation · creator economy · key accounts &amp; GTM. 4 AI builds shipped: DueKind (collections voice agent), ShelfSense (D2C demand-planning agent), Flywheel (partner acquisition engine), BeatPlan (territory &amp; ICP planner for field sales).">
@@ -15,318 +15,277 @@
 <meta property="og:image" content="https://harshit-port.vercel.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Harshit&#39;s port: colourful shipping containers on a blue background, one lifted by a white crane claw">
+<meta property="og:image:alt" content="Harshit&#39;s port: &quot;Hi, I&#39;m Harshit.&quot; in white serif type on a blue sky above a bank of clouds">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Harshit Sinha · Revenue, partnerships &amp; AI agents, shipped.">
 <meta name="twitter:description" content="Harshit Sinha: Growth &amp; monetisation · creator economy · key accounts &amp; GTM. 4 AI builds shipped: DueKind (collections voice agent), ShelfSense (D2C demand-planning agent), Flywheel (partner acquisition engine), BeatPlan (territory &amp; ICP planner for field sales).">
 <meta name="twitter:image" content="https://harshit-port.vercel.app/assets/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Harshit Sinha","jobTitle":"Growth & monetisation · creator economy · key accounts & GTM","description":"Growth and monetisation operator with ~7 years across creator-economy SaaS and B2C edtech. Went from selling end to end to educators and creators to owning a ₹75Cr+ GMV category at Classplus, growing it through take-rate, pricing and upsell levers, including AI products built on the Gemini API, WhatsApp commerce and performance marketing for creators. Strong at turning customer conversations into personas, offers and GTM plays, with hands-on international selling in the Middle East. PGP candidate at Mesa School of Business.","url":"https://harshit-port.vercel.app"}</script>
 <!-- META:END -->
-<meta name="theme-color" content="#0f74e0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f74e0'/%3E%3Ctext x='11' y='47' font-family='Arial,sans-serif' font-weight='900' font-size='44' fill='white'%3Eh%3C/text%3E%3Ccircle cx='49' cy='43' r='6' fill='%23ffd23f'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#2766a8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232766a8'/%3E%3Ctext x='13' y='47' font-family='Georgia,serif' font-style='italic' font-size='46' fill='white'%3Eh%3C/text%3E%3Ccircle cx='49' cy='43' r='5' fill='%23ffd23f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,500,700,800&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
 <style>
-/* ---------- registered properties: transitioned for real growth (no scale()) ---------- */
-@property --x { syntax: '<length>'; inherits: false; initial-value: 0px; }
-@property --y { syntax: '<length>'; inherits: false; initial-value: 0px; }
-@property --w { syntax: '<length>'; inherits: true; initial-value: 240px; }
-@property --h { syntax: '<length>'; inherits: true; initial-value: 100px; }
-@property --d { syntax: '<length>'; inherits: true; initial-value: 96px; }
-@property --rx { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-@property --ry { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-@property --rz { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-@property --cx { syntax: '<length>'; inherits: true; initial-value: 0px; }
-@property --cy { syntax: '<length>'; inherits: true; initial-value: 90px; }
-@property --span { syntax: '<length>'; inherits: true; initial-value: 150px; }
-@property --finger-length { syntax: '<length>'; inherits: true; initial-value: 46px; }
-@property --open { syntax: '<number>'; inherits: true; initial-value: 1; }
-
 :root {
-  --b1: #0f74e0; --b2: #1f93f2; --b3: #46b8ff;
-  --yellow: #ffd23f; --pale: #d7ecff; --ink: #14213d;
-  --ease: cubic-bezier(.55, 0, .25, 1);
-  --pad: 48px;
-  --f-display: 'Clash Display', 'Cabinet Grotesk', system-ui, sans-serif;
-  --f-body: 'Cabinet Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sky-a: #2766a8; --sky-b: #3478bd; --sky-c: #5a9cd6;
+  --yellow: #ffd23f; --ink: #14213d; --line: rgba(255,255,255,.78);
+  --soft: rgba(255,255,255,.88); --muted: rgba(255,255,255,.74);
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --inset: 12px;
+  --f-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --f-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --f-body: 'Cabinet Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --f-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
-@media (max-width: 700px) { :root { --pad: 14px; } }
+html.night { --sky-a: #07122a; --sky-b: #0d1f42; --sky-c: #1a3463; --line: rgba(220,232,255,.55); }
+@media (max-width: 700px) { :root { --inset: 8px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; }
-html { background: var(--b1); overflow-x: hidden; }
+html { background: var(--sky-a); overflow-x: clip; }
 body {
-  font-family: var(--f-body); color: #fff; min-height: 100vh; min-height: 100svh;
-  background: linear-gradient(180deg, var(--b1) 0%, var(--b2) 55%, var(--b3) 100%);
-  overflow-x: hidden; -webkit-font-smoothing: antialiased;
+  font-family: var(--f-body); color: #fff; min-height: 100vh; -webkit-font-smoothing: antialiased; overflow-x: clip;
+  background: linear-gradient(180deg, var(--sky-a) 0%, var(--sky-b) 70%, var(--sky-b) 100%) fixed;
+  transition: background-color .6s ease;
 }
 button { font-family: inherit; }
+a { color: inherit; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 .sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.no-js .js-only, .no-js .site { display: none !important; }
+.no-js .js-only, .no-js .site, .no-js .chrome { display: none !important; }
+.skip { position: absolute; left: 16px; top: -80px; z-index: 500; background: var(--yellow); color: var(--ink); font-weight: 800; padding: 10px 14px; border-radius: 999px; text-decoration: none; }
+.skip:focus { top: 16px; }
 
-.skip { position: absolute; left: 12px; top: -60px; z-index: 500; background: var(--yellow); color: var(--ink); font-weight: 800; padding: 10px 14px; border-radius: 999px; text-decoration: none; }
-.skip:focus { top: 12px; }
+/* ---------- chrome: frame, theme toggle, progress, dock ---------- */
+.frame { position: fixed; inset: var(--inset); border: 1.5px solid var(--line); pointer-events: none; z-index: 90; }
+.theme {
+  position: fixed; top: calc(var(--inset) + 12px); right: calc(var(--inset) + 12px); z-index: 95;
+  width: 40px; height: 40px; border-radius: 50%; border: 0; background: transparent; color: #fff; cursor: pointer; display: grid; place-items: center;
+}
+.theme:hover { background: rgba(255,255,255,.14); }
+.theme svg { width: 22px; height: 22px; }
+.theme .moon, html.night .theme .sun { display: none; }
+html.night .theme .moon { display: block; }
+.progress { position: fixed; right: calc(var(--inset) + 10px); top: 50%; transform: translateY(-50%); width: 3px; height: 130px; background: rgba(255,255,255,.22); z-index: 85; border-radius: 3px; overflow: hidden; }
+.progress i { display: block; width: 100%; height: 100%; background: #fff; transform-origin: top; transform: scaleY(var(--prog, 0)); }
+.dock {
+  position: fixed; left: 50%; bottom: calc(var(--inset) + 14px); z-index: 88; transform: translate(-50%, 20px);
+  display: flex; gap: 2px; padding: 5px; border-radius: 999px; background: rgba(10,40,95,.42);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.28);
+  opacity: 0; visibility: hidden; transition: opacity .35s ease, transform .35s var(--ease), visibility 0s linear .35s;
+}
+.dock.on { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .35s ease, transform .35s var(--ease), visibility 0s; }
+.dock a, .dock button { font: 800 11.5px/1 var(--f-body); letter-spacing: .14em; text-transform: uppercase; color: #fff; text-decoration: none; background: none; border: 0; padding: 10px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.dock a:hover, .dock button:hover { background: rgba(255,255,255,.16); }
+.dock .hl { background: #fff; color: #1d5596; }
+.dock .hl:hover { background: #fff; }
+@media (max-width: 700px) { .progress { display: none; } .dock a, .dock button { padding: 9px 9px; font-size: 10.5px; letter-spacing: .08em; } }
 
-/* ---------- site shell ---------- */
-.site {
-  position: relative; display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh;
-  background-image:
-    linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
-  background-size: 44px 44px;
+/* ---------- header (scrolls with the intro) ---------- */
+.top {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: 8px 18px; padding: calc(var(--inset) + 16px) calc(var(--inset) + 66px) 0 calc(var(--inset) + 24px);
 }
-
-/* ---------- nav ---------- */
-.nav {
-  position: relative; z-index: 80; display: grid; align-items: center; gap: 8px 16px;
-  grid-template-columns: auto 1fr auto; grid-template-areas: "logo mid right";
-  min-height: 72px; padding: 0 var(--pad);
-  background: linear-gradient(rgba(4,36,104,.22), rgba(4,36,104,0));
-}
-.logo { grid-area: logo; display: block; line-height: 0; border-radius: 10px; }
-.logo svg { width: 112px; height: auto; display: block; overflow: visible; }
-.nav-mid { grid-area: mid; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px; }
-.nav-right { grid-area: right; display: flex; align-items: center; gap: 10px; justify-self: end; }
-.nb {
-  background: none; border: 0; color: #fff; font: 700 15px/1 var(--f-body); padding: 10px 12px;
-  border-radius: 999px; cursor: pointer; text-decoration: none; white-space: nowrap;
-}
-.nb:hover { background: rgba(255,255,255,.16); }
-.nb.pill { background: rgba(255,255,255,.16); }
-.nb.pill:hover { background: rgba(255,255,255,.26); }
-.hire { display: inline-flex; align-items: center; gap: 8px; font: 700 15px/1 var(--f-body); color: #fff; margin: 0 6px 0 10px; white-space: nowrap; }
-.hire select {
-  appearance: none; -webkit-appearance: none; font: 800 14px/1.1 var(--f-body); color: var(--ink);
+.logo { font: italic 400 32px/1 var(--f-serif); color: #fff; text-decoration: none; letter-spacing: -.01em; padding: 2px 4px; border-radius: 6px; }
+.logo span { color: var(--yellow); }
+.top-nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 2px 4px; }
+.tn { font: 700 14px/1 var(--f-body); letter-spacing: .02em; color: #fff; text-decoration: none; background: none; border: 0; padding: 10px 11px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.tn:hover { background: rgba(255,255,255,.15); }
+.tn.talk { font: italic 400 21px/1 var(--f-serif); letter-spacing: 0; padding: 8px 12px; }
+.hire { display: inline-flex; align-items: center; gap: 8px; font: 700 14px/1 var(--f-body); color: #fff; margin: 0 4px 0 8px; white-space: nowrap; }
+.lens-select {
+  appearance: none; -webkit-appearance: none; font: 800 13.5px/1.1 var(--f-body); color: var(--ink);
   background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2314213d' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center / 10px;
   border: 0; border-radius: 999px; padding: 9px 32px 9px 14px; cursor: pointer; max-width: 210px;
 }
-.talk { font: 600 18px/1 var(--f-display); color: #fff; text-decoration: none; padding: 10px 4px; white-space: nowrap; letter-spacing: .01em; }
-.talk:hover { text-decoration: underline; text-underline-offset: 4px; }
-@media (max-width: 1060px) {
-  .nav { grid-template-columns: auto 1fr; grid-template-areas: "logo right" "mid mid"; padding-top: 10px; padding-bottom: 6px; }
+@media (max-width: 900px) {
+  .top { justify-content: center; padding-right: calc(var(--inset) + 56px); }
+  .logo { margin-right: auto; }
+  .top-nav { width: 100%; justify-content: center; }
 }
 @media (max-width: 700px) {
-  .logo svg { width: 92px; }
-  .nb { font-size: 14px; padding: 9px 9px; }
+  .top { padding: calc(var(--inset) + 12px) calc(var(--inset) + 50px) 0 calc(var(--inset) + 12px); }
+  .logo { font-size: 28px; }
+  .tn { font-size: 13px; padding: 9px 8px; }
+  .tn.talk { font-size: 18px; }
   .hire { margin: 0 2px; }
-  .hire select { font-size: 13px; padding: 8px 28px 8px 12px; max-width: 160px; }
-  .talk { font-size: 16px; }
+  .lens-select { font-size: 12.5px; padding: 8px 28px 8px 12px; max-width: 160px; }
 }
 
-/* ---------- stage ---------- */
-.stage { position: relative; flex: 1 1 auto; min-height: 520px; overflow: hidden; overflow: clip; isolation: isolate; }
-.backword {
-  position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); z-index: 0;
-  font: 700 clamp(90px, 19vw, 330px)/.8 var(--f-display); letter-spacing: -.04em; color: #fff;
-  white-space: nowrap; pointer-events: none; user-select: none;
+/* ---------- 1. intro: sky ---------- */
+.intro { position: relative; height: 210vh; }
+.intro .pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; overflow: clip;
+  background: linear-gradient(180deg, var(--sky-a) 0%, var(--sky-b) 55%, var(--sky-c) 100%); --p: 0; }
+.stars { position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; pointer-events: none;
+  background-image: radial-gradient(1.2px 1.2px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 28% 42%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 46% 12%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 63% 33%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 78% 16%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 88% 46%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 8% 58%, #fff 50%, transparent 51%), radial-gradient(1.3px 1.3px at 36% 64%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 70% 60%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 56% 52%, #fff 50%, transparent 51%); }
+html.night .stars { opacity: .85; }
+.clouds-wrap { position: absolute; inset: 0; transform-origin: 50% 78%; will-change: transform;
+  transform: scale(calc(1 + var(--p) * 2.3)); opacity: calc(1.5 - var(--p) * 1.6); }
+.clouds { position: absolute; left: 50%; bottom: -4%; height: 70%; width: auto; min-width: 110%; aspect-ratio: 2400 / 900; transform: translateX(-50%); }
+@media (max-width: 700px) { .clouds { height: 58%; } }
+@media (max-height: 700px) { .clouds { bottom: -12%; } }
+html.night .clouds { opacity: .32; }
+.hello {
+  position: absolute; left: 50%; top: 46%; width: min(760px, calc(100% - 48px)); text-align: center; z-index: 5;
+  transform: translate(-50%, calc(-50% - var(--p) * 160px)); opacity: calc(1 - var(--p) * 2.4);
+  text-shadow: 0 1px 2px rgba(8,36,84,.35);
 }
-@media (max-width: 700px) { .backword { font-size: 18vw; top: 60%; } }
-.depot {
-  position: absolute; left: var(--pad); top: 58px; z-index: 5; margin: 0;
-  font: 800 11px/1 var(--f-body); letter-spacing: .18em; color: var(--pale); text-transform: uppercase;
-  background: rgba(4,30,92,.42); padding: 7px 11px; border-radius: 999px;
-}
-.depot b { color: var(--yellow); font-weight: 800; }
-.pickpill {
-  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 45;
-  display: flex; align-items: center; gap: 12px; padding: 6px 6px 6px 16px; border-radius: 999px;
-  background: rgba(8,35,95,.42); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,.32); font: 800 11px/1 var(--f-body); letter-spacing: .16em; color: #fff; white-space: nowrap;
-}
-.pickpill button { font: 800 11px/1 var(--f-body); letter-spacing: .12em; background: #fff; color: #0b3f99; border: 0; border-radius: 999px; padding: 8px 12px; cursor: pointer; }
-@media (max-width: 700px) { .pickpill, .depot { display: none; } }
-
-.pile { position: absolute; inset: 0; z-index: 10; }
-.shadow { position: absolute; z-index: 0; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
-  background: radial-gradient(closest-side, rgba(3,25,80,.42), rgba(3,25,80,0)); }
-.badge {
-  position: absolute; z-index: 4000; transform: translate(-50%, -100%); pointer-events: none;
-  font: 800 10px/1 var(--f-body); letter-spacing: .14em; background: var(--yellow); color: var(--ink);
-  padding: 6px 9px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,20,70,.3);
-}
-@media (max-width: 700px) { .badge { font-size: 7.5px; letter-spacing: .06em; padding: 4px 6px; } }
-
-/* ---------- containers: real CSS-3D cuboids ---------- */
-.box {
-  position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; z-index: 1;
-  transform-style: preserve-3d; transform-origin: 0 0;
-  transform: perspective(calc(var(--w) * 5)) rotateX(var(--rx)) rotateY(var(--ry)) rotateZ(var(--rz));
-  transition-property: --x, --y, --w, --h, --d, --rx, --ry, --rz, translate;
-  transition-duration: var(--bdur), var(--bdur), var(--bdur), var(--bdur), var(--bdur), var(--bdur), var(--bdur), var(--bdur), .22s;
-  transition-timing-function: var(--ease);
-  --bdur: 0ms; --lf: .28; cursor: pointer;
-  --edge: color-mix(in srgb, var(--dk) 62%, #000);
-  --rib: calc(var(--w) / 26);
-  --ribs: repeating-linear-gradient(90deg,
-    rgba(255,255,255,.15) 0, rgba(255,255,255,.15) calc(var(--rib) * .2),
-    rgba(255,255,255,0) calc(var(--rib) * .2), rgba(255,255,255,0) calc(var(--rib) * .5),
-    rgba(0,0,0,.17) calc(var(--rib) * .5), rgba(0,0,0,.17) calc(var(--rib) * .72),
-    rgba(0,0,0,0) calc(var(--rib) * .72), rgba(0,0,0,0) var(--rib));
-}
-.box:not(.held):hover, .box:not(.held):focus-within { translate: 0 -10px; }
-.box.open { cursor: default; }
-@media (max-width: 700px) { .box { --lf: .25; } }
-
-.face { position: absolute; border: 1.5px solid var(--edge); pointer-events: auto; }
-.f-back  { left: calc(var(--w) / -2); top: calc(var(--h) / -2); width: var(--w); height: var(--h);
-  transform: rotateY(180deg) translateZ(calc(var(--d) / 2)); background: var(--ribs), var(--c); }
-.f-left, .f-right { left: calc(var(--d) / -2); top: calc(var(--h) / -2); width: var(--d); height: var(--h);
-  background: linear-gradient(90deg, transparent calc(50% - 1.5px), rgba(0,0,0,.35) calc(50% - 1.5px), rgba(0,0,0,.35) calc(50% + 1.5px), transparent calc(50% + 1.5px)), var(--ribs), var(--dk); }
-.f-left  { transform: rotateY(-90deg) translateZ(calc(var(--w) / 2)); }
-.f-right { transform: rotateY(90deg) translateZ(calc(var(--w) / 2)); }
-.f-top, .f-bottom { left: calc(var(--w) / -2); top: calc(var(--d) / -2); width: var(--w); height: var(--d); }
-.f-top { transform: rotateX(90deg) translateZ(calc(var(--h) / 2));
-  background: linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,0)), var(--ribs), var(--c);
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
-.f-bottom { transform: rotateX(-90deg) translateZ(calc(var(--h) / 2)); background: var(--dk); }
-
-.doors { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-style: preserve-3d; transform: translateZ(calc(var(--d) / 2)); }
-.door {
-  position: absolute; top: calc(var(--h) / -2); width: calc(var(--w) / 2); height: var(--h);
-  transform-style: preserve-3d; pointer-events: auto;
-  transition: transform var(--ddur, 450ms) var(--dease, var(--ease));
-}
-.door.l { left: calc(var(--w) / -2); transform-origin: 0 50%; }
-.door.r { left: 0; transform-origin: 100% 50%; }
-.box.open .door.l { transform: rotateY(-122deg); }
-.box.open .door.r { transform: rotateY(122deg); }
-.door .out, .door .in { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border: 1.5px solid var(--edge); }
-.door .out { overflow: hidden; background: var(--ribs), var(--c); }
-.door .in { transform: rotateY(180deg); background: var(--ribs), var(--dk); }
-.door.l .out { box-shadow: inset -3px 0 0 rgba(0,0,0,.32), inset 0 2px 0 rgba(255,255,255,.18); }
-.door.r .out { box-shadow: inset 3px 0 0 rgba(0,0,0,.32), inset 0 2px 0 rgba(255,255,255,.18); }
-.door .out::after { content: ''; position: absolute; top: 5%; bottom: 5%; width: calc(var(--w) * .011); background: rgba(0,0,0,.2); border-radius: 3px; }
-.door.l .out::after { right: 14%; }
-.door.r .out::after { left: 14%; }
-.label {
-  position: absolute; top: calc(var(--h) * .1); left: calc(var(--w) * .06); white-space: nowrap;
-  font: 700 calc(var(--h) * var(--lf))/.84 var(--f-display); letter-spacing: -.01em; color: #fff;
-  text-transform: uppercase; text-shadow: 0 2px 0 rgba(0,0,0,.16);
-}
-.label span { display: block; }
-.door.r .label { left: calc(var(--w) * .06 - var(--w) / 2); }
-.tag { position: absolute; right: calc(var(--w) * .045); bottom: calc(var(--h) * .09);
-  font: 800 calc(var(--h) * .075)/1 var(--f-body); letter-spacing: .14em; color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.2); white-space: nowrap; }
-.sticker { position: absolute; left: calc(var(--w) * .05); bottom: calc(var(--h) * .1);
-  font: 800 calc(var(--h) * .068)/1 var(--f-body); letter-spacing: .08em; padding: .4em .55em; border-radius: .3em;
-  transform: rotate(-6deg); background: var(--yellow); color: var(--ink); box-shadow: 0 2px 0 rgba(0,0,0,.25); white-space: nowrap; }
-.sticker.live { background: #22c55e; color: #032a12; }
-.front {
-  position: absolute; left: calc(var(--w) / -2); top: calc(var(--h) / -2); width: var(--w); height: var(--h);
-  transform: translateZ(calc(var(--d) / 2 + 1px)); background: transparent; border: 0; padding: 0; margin: 0;
-  cursor: pointer; border-radius: 3px; -webkit-tap-highlight-color: transparent;
-}
-.front:focus-visible { outline: 3px solid var(--yellow); outline-offset: calc(var(--h) * -.07); }
-.box.open .front, .box.open .face, .box.open .door { pointer-events: none; }
-
-/* lens: glow + dim on leaves only (never on preserve-3d elements) */
-.box.match .door .out { box-shadow: 0 0 0 2px var(--yellow), 0 0 26px 6px rgba(255,210,63,.6); }
-.box.match .f-top { box-shadow: 0 0 0 2px var(--yellow), 0 0 22px 4px rgba(255,210,63,.5); }
-.box.dim:not(.held) .face, .box.dim:not(.held) .door .out, .box.dim:not(.held) .door .in { filter: brightness(.74) saturate(.7); }
-
-/* ---------- inside: recessed inner wall ---------- */
-.inner {
-  position: absolute; left: calc(var(--w) / -2); top: calc(var(--h) / -2); width: var(--w); height: var(--h);
-  transform: translateZ(calc(var(--d) / 2 - var(--w) * .05));
-  background:
-    repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 2px, rgba(255,255,255,0) 2px 26px),
-    radial-gradient(120% 90% at 50% 0%, #142a5c 0%, #0b1733 70%);
-  border: 2px solid #050c1e; overflow: auto; overscroll-behavior: contain;
-  font-size: var(--fs, 16px); color: #dfe7f5; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.3) transparent;
-  cursor: auto;
-}
-.content { min-height: 100%; display: flex; flex-direction: column; padding: 1.15em 1.5em; opacity: 0; transition: opacity .4s ease .12s; }
-.box.open .content { opacity: 1; }
-.content > .wrap { margin-block: auto; }
-.krow { display: flex; align-items: center; gap: .6em; flex-wrap: wrap; }
-.kicker { font: 800 .7em/1.25 var(--f-body); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
-.st { font: 800 .64em/1 var(--f-body); letter-spacing: .1em; text-transform: uppercase; padding: .4em .65em; border-radius: 999px; background: rgba(255,210,63,.16); color: var(--yellow); white-space: nowrap; }
-.st.live { background: rgba(34,197,94,.2); color: #6ee79c; }
-.ch { font: 600 2.05em/1.05 var(--f-display); margin: .28em 0 .32em; letter-spacing: -.01em; color: #fff; }
-.ch:focus { outline: none; }
-.ch em { font: italic 400 1.14em/1 var(--f-serif); color: var(--acc); letter-spacing: 0; padding-right: .04em; }
-.lead, .tagline { font-size: 1em; line-height: 1.42; color: #cfd9ea; margin: 0 0 .75em; }
-.qline { font: 800 .74em/1.2 var(--f-body); letter-spacing: .12em; text-transform: uppercase; color: #fff; margin: .2em 0 .45em; }
-.chips { display: flex; flex-wrap: wrap; gap: .4em; margin: 0 0 .85em; }
-.chip { font: 700 .8em/1 var(--f-body); padding: .6em .9em; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.38); background: transparent; color: #fff; cursor: pointer; }
-.chip:hover { background: rgba(255,255,255,.1); }
-.chip[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .55em; margin: 0 0 .8em; padding: 0; list-style: none; }
-.stats.four { grid-template-columns: repeat(4, 1fr); }
-.stat { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.11); border-radius: .6em; padding: .55em .7em .6em; }
-.stat b { display: block; font: 600 1.6em/1 var(--f-display); color: #fff; }
-.stat span { display: block; font-size: .74em; line-height: 1.3; color: #b8c6dd; margin-top: .32em; }
-.why { border-left: .22em solid var(--yellow); background: rgba(255,210,63,.09); padding: .4em .75em; margin: 0 0 .7em; font-size: .86em; line-height: 1.4; color: #f1f4fa; }
-.why b { color: var(--yellow); }
-.runs { font-size: .72em; line-height: 1.4; color: #9fb1cf; margin: 0 0 .8em; }
-.btns { display: flex; flex-wrap: wrap; align-items: center; gap: .45em; }
-.btns .start { font: 800 .7em/1 var(--f-body); letter-spacing: .12em; text-transform: uppercase; color: #fff; margin-right: .2em; }
+.hello.gone { visibility: hidden; }
+.hello h1 { font: 400 clamp(40px, 6.2vw, 78px)/1.02 var(--f-serif); margin: 0 0 .18em; letter-spacing: -.01em; }
+.hello h1:focus { outline: none; }
+.hello h1 em { font-style: italic; }
+.hello .pitch { font: italic 400 clamp(21px, 2.4vw, 30px)/1.2 var(--f-serif); margin: 0 0 16px; color: #fff; }
+.hello .lead { font-size: clamp(15.5px, 1.25vw, 17.5px); line-height: 1.55; color: #fff; margin: 0 auto 18px; max-width: 640px; }
+.qline { font: 800 11.5px/1.2 var(--f-body); letter-spacing: .18em; text-transform: uppercase; margin: 0 0 10px; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 16px; }
+.chip { font: 700 13.5px/1 var(--f-body); padding: 10px 14px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.7); background: rgba(255,255,255,.06); color: #fff; cursor: pointer; }
+.chip:hover { background: rgba(255,255,255,.16); }
+.chip[aria-pressed="true"] { background: #fff; border-color: #fff; color: #1d5596; }
+.btns { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.hello .btns { justify-content: center; }
+.btns .start { font: 800 11.5px/1 var(--f-body); letter-spacing: .14em; text-transform: uppercase; margin-right: 2px; }
 .pbtn {
-  font: 700 .8em/1 var(--f-body); padding: .75em 1.1em; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.42);
-  background: transparent; color: #fff; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: .35em; white-space: nowrap;
+  font: 700 14px/1 var(--f-body); padding: 12px 17px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.75);
+  background: transparent; color: #fff; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
 }
-.pbtn:hover { background: rgba(255,255,255,.12); }
-.pbtn.main { background: var(--acc); border-color: var(--acc); color: #0b1733; }
-.pbtn.main:hover { filter: brightness(1.08); }
+.pbtn:hover { background: rgba(255,255,255,.15); }
+.hello .pbtn:not(.main), .hello .chip:not([aria-pressed="true"]) { background: rgba(16,58,118,.28); }
+.pbtn.main { background: #fff; border-color: #fff; color: #1b4f8c; }
+.pbtn.main:hover { background: #eef5ff; }
 .pbtn.next { border-style: dashed; }
-.small { font-size: .74em; line-height: 1.4; color: #9fb1cf; margin: .85em 0 0; }
-.tl { list-style: none; padding: 0; margin: 0 0 .9em; display: grid; gap: .45em; }
-.tl li { display: grid; grid-template-columns: 7.2em 1fr; gap: .8em; font-size: .84em; line-height: 1.35; }
-.tl .when { color: var(--acc); font-weight: 800; }
-.tl b { color: #fff; }
-.tl span.ln { display: block; color: #b8c6dd; }
-.mailpill { text-transform: none; }
-
+.small { font-size: 13.5px; line-height: 1.45; color: #fff; margin: 16px 0 0; opacity: .92; }
+.scrollhint { position: absolute; left: 50%; bottom: calc(var(--inset) + 22px); transform: translateX(-50%); z-index: 6;
+  display: flex; align-items: center; gap: 8px; font: 800 11px/1 var(--f-body); letter-spacing: .26em; color: #fff; opacity: calc(1 - var(--p) * 5); }
+.scrollhint i { width: 14px; height: 14px; border: 1.5px solid #fff; border-radius: 50%; position: relative; }
+.scrollhint i::after { content: ''; position: absolute; left: 50%; top: 2px; width: 2px; height: 4px; margin-left: -1px; background: #fff; border-radius: 1px; animation: drip 1.6s ease-in-out infinite; }
+@keyframes drip { 0% { transform: translateY(0); opacity: 1; } 70% { transform: translateY(4px); opacity: 0; } 100% { opacity: 0; } }
 @media (max-width: 700px) {
-  .ch { font-size: 1.75em; }
-  .stats, .stats.four { grid-template-columns: 1fr; gap: .35em; }
-  .stats.four { grid-template-columns: 1fr 1fr; }
-  .stat { display: flex; align-items: baseline; gap: .6em; padding: .45em .6em; }
-  .stats.four .stat { display: block; }
-  .stat b { font-size: 1.3em; min-width: 3.9em; flex: none; }
-  .stat span { margin-top: 0; }
-  .runs { display: none; }
-  .tl li { grid-template-columns: 5.6em 1fr; }
-  .content { padding: 1em 1.1em; }
+  .intro { height: 190vh; }
+  .hello { top: 54%; }
+  .hello .lead { font-size: 15px; margin-bottom: 14px; }
+  .chip { font-size: 12.5px; padding: 8px 11px; }
+  .pbtn { font-size: 13px; padding: 11px 14px; }
 }
 
-/* ---------- claw (aria-hidden) ---------- */
-.claw {
-  position: absolute; inset: 0; pointer-events: none; z-index: 60;
-  transition-property: --cx, --cy, --span, --finger-length, --open;
-  transition-duration: var(--cdur), var(--cdur), var(--cdur), var(--cdur), var(--odur);
-  transition-timing-function: var(--ease), var(--ease), var(--ease), var(--ease), cubic-bezier(.3, 1.7, .5, 1);
-  --cdur: 0ms; --odur: 0ms;
+/* ---------- 2. word tunnel ---------- */
+.tunnel-sec { position: relative; height: 330vh; }
+.tunnel-sec .pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; overflow: clip; perspective: 700px; perspective-origin: 50% 50%; }
+.corridor { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
+.word {
+  position: absolute; left: 0; top: 0; white-space: nowrap; font: 400 var(--wf, 80px)/1 var(--f-serif); letter-spacing: .03em;
+  color: #eef4fb; text-transform: uppercase; transform-origin: 0 0; backface-visibility: hidden; will-change: transform, opacity;
 }
-.rail { position: absolute; left: 12px; right: 12px; top: 20px; height: 16px; border-radius: 9px;
-  background: linear-gradient(#ffffff, #cdd7e3); box-shadow: 0 7px 16px rgba(3,40,110,.35), inset 0 -2px 0 rgba(0,0,0,.08); }
-.rail::after { content: ''; position: absolute; left: 12px; right: 12px; top: 7px; height: 2px;
-  background: repeating-linear-gradient(90deg, rgba(70,90,120,.35) 0 10px, transparent 10px 18px); }
-.carriage { position: absolute; top: 12px; left: calc(var(--cx) - 34px); width: 68px; height: 34px; border-radius: 12px;
-  background: linear-gradient(#ffffff, #dde5ee); box-shadow: 0 7px 14px rgba(3,40,110,.35), inset 0 -3px 0 rgba(0,0,0,.06); }
-.carriage::before, .carriage::after { content: ''; position: absolute; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: #93a2b6; }
-.carriage::before { left: 11px; } .carriage::after { right: 11px; }
-.rod { position: absolute; top: 44px; left: calc(var(--cx) - 3px); width: 6px; height: max(0px, calc(var(--cy) - 78px));
-  background: linear-gradient(90deg, #8f9bab, #ffffff 45%, #8693a3); }
-.arm { position: absolute; top: calc(var(--cy) - 24px); left: calc(var(--cx) - var(--span) / 2 - 6px); width: calc(var(--span) + 12px); height: 10px;
-  border-radius: 6px; background: linear-gradient(#ffffff, #d3dbe5); box-shadow: 0 5px 10px rgba(3,40,110,.3); }
-.finger { position: absolute; top: calc(var(--cy) - 24px); width: 12px; height: var(--finger-length); border-radius: 6px;
-  background: linear-gradient(90deg, #dfe6ee, #ffffff 50%, #ccd5e0); transform-origin: 50% 5px; box-shadow: 0 5px 10px rgba(3,40,110,.3); }
-.finger::after { content: ''; position: absolute; bottom: -1px; width: 17px; height: 10px; border-radius: 5px; background: #fff; box-shadow: 0 3px 6px rgba(3,40,110,.25); }
-.finger.l { left: calc(var(--cx) - var(--span) / 2 - 6px); transform: rotate(calc(var(--open) * 16deg)); }
-.finger.l::after { left: 0; }
-.finger.r { left: calc(var(--cx) + var(--span) / 2 - 6px); transform: rotate(calc(var(--open) * -16deg)); }
-.finger.r::after { right: 0; }
-.head { position: absolute; top: calc(var(--cy) - 34px); left: calc(var(--cx) - 36px); width: 72px; height: 34px;
-  border-radius: 13px 13px 15px 15px; background: linear-gradient(#ffffff, #d6dee8); box-shadow: 0 8px 18px rgba(3,40,110,.35), inset 0 -3px 0 rgba(0,0,0,.06); }
-.head::after { content: ''; position: absolute; left: 50%; top: 9px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, #b8c4d3); }
+.word.it { font-style: italic; text-transform: none; }
+.tunnel-end { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(var(--es, .2)); opacity: var(--eo, 0); text-align: center; width: min(720px, 86vw); pointer-events: none; }
+.tunnel-end p { font: italic 400 clamp(30px, 4.6vw, 60px)/1.08 var(--f-serif); margin: 0 0 12px; }
+.tunnel-end span { font: 800 12px/1 var(--f-body); letter-spacing: .26em; text-transform: uppercase; }
+.tunnel-sec.static { height: auto; }
+.tunnel-sec.static .pin { position: relative; height: auto; perspective: none; padding: 16vh 8vw; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; }
+.tunnel-sec.static .corridor { position: static; width: auto; height: auto; display: contents; }
+.tunnel-sec.static .word { position: static; transform: none !important; opacity: 1 !important; font-size: clamp(30px, 5vw, 64px); }
+.tunnel-sec.static .tunnel-end { position: static; transform: none; opacity: 1; width: 100%; margin-top: 30px; }
+
+/* ---------- 3. builds ---------- */
+.sec-head { text-align: center; padding: 16vh 24px 2vh; }
+.sec-title { font: 400 clamp(26px, 3.8vw, 50px)/1.1 var(--f-serif); letter-spacing: .5em; padding-left: .5em; text-transform: uppercase; margin: 0 0 14px; }
+.sec-title:focus { outline: none; }
+.sec-sub { font-size: 15.5px; line-height: 1.5; margin: 0 auto; max-width: 620px; }
+.sec-sub .hire { margin: 6px 0 0; }
+.build {
+  position: relative; min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 76px);
+  align-items: center; padding: 10vh clamp(28px, 7vw, 120px); scroll-margin-top: 0;
+}
+.build:nth-child(even) .art { order: 2; }
+.art { position: relative; aspect-ratio: 4 / 3; border: 1.5px solid var(--line); padding: 10px; background: rgba(255,255,255,.06); }
+.art .canvas { position: relative; width: 100%; height: 100%; overflow: hidden; box-shadow: 0 30px 60px rgba(6,28,70,.35); }
+.art svg { display: block; width: 100%; height: 108%; transform: translateY(calc(var(--bp, .5) * -7%)); }
+.art .cap { position: absolute; left: 10px; right: 10px; bottom: -30px; display: flex; justify-content: space-between; font: 800 10.5px/1 var(--f-body); letter-spacing: .2em; text-transform: uppercase; opacity: .9; }
+.spin { transform-box: fill-box; transform-origin: center; animation: spin 48s linear infinite; }
+.spin.rev { animation-duration: 70s; animation-direction: reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.btext { max-width: 620px; }
+.krow { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.kicker { font: 800 11.5px/1.3 var(--f-body); letter-spacing: .16em; text-transform: uppercase; }
+.st { font: 800 10.5px/1 var(--f-body); letter-spacing: .12em; text-transform: uppercase; padding: 6px 9px; border-radius: 999px; background: rgba(255,210,63,.22); color: #fff; border: 1px solid rgba(255,210,63,.7); white-space: nowrap; }
+.st.live { background: rgba(34,197,94,.25); border-color: rgba(110,231,156,.85); }
+.best { font: 800 10.5px/1 var(--f-body); letter-spacing: .12em; text-transform: uppercase; padding: 6px 9px; border-radius: 999px; background: var(--yellow); color: var(--ink); white-space: nowrap; }
+.ch { font: 400 clamp(36px, 4.4vw, 62px)/1.02 var(--f-serif); margin: 0 0 14px; letter-spacing: -.01em; }
+.ch:focus { outline: none; }
+.ch em { font-style: italic; }
+.ch .name { display: block; font: 800 13px/1.2 var(--f-body); letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; }
+.tagline { font-size: clamp(16px, 1.25vw, 18px); line-height: 1.5; margin: 0 0 20px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0 0 20px; padding: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat { padding: 14px 14px 14px 0; }
+.stat + .stat { padding-left: 14px; border-left: 1px solid rgba(255,255,255,.4); }
+.stat b { display: block; font: 400 clamp(30px, 3vw, 42px)/1 var(--f-serif); }
+.stat span { display: block; font-size: 13px; line-height: 1.35; margin-top: 6px; color: var(--soft); }
+.why { border-left: 3px solid var(--yellow); background: rgba(255,210,63,.12); padding: 10px 14px; margin: 0 0 16px; font-size: 15px; line-height: 1.45; }
+.why b { color: var(--yellow); }
+html.night .why b { color: var(--yellow); }
+.runs { font-size: 13px; line-height: 1.45; margin: 0 0 18px; color: var(--soft); }
+.build.dim .art, .build.dim .btext { opacity: .62; }
+.build.dim:hover .art, .build.dim:hover .btext, .build.dim:focus-within .art, .build.dim:focus-within .btext { opacity: 1; }
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.in .reveal { opacity: 1; transform: none; }
+@media (max-width: 900px) {
+  .build { grid-template-columns: 1fr; min-height: 0; padding: 9vh 26px 8vh; gap: 46px; }
+  .build:nth-child(even) .art { order: 0; }
+  .btext { max-width: none; }
+}
+@media (max-width: 700px) {
+  .build { padding: 8vh 20px 7vh; }
+  .stats { grid-template-columns: 1fr; }
+  .stat, .stat + .stat { padding: 10px 0; border-left: 0; display: flex; align-items: baseline; gap: 14px; }
+  .stat + .stat { border-top: 1px solid rgba(255,255,255,.35); }
+  .stat b { font-size: 30px; min-width: 96px; flex: none; }
+  .stat span { margin: 0; }
+  .runs { display: none; }
+}
+
+/* ---------- 4. experience ---------- */
+.exp { padding: 6vh clamp(24px, 7vw, 120px) 12vh; scroll-margin-top: 0; }
+.exp-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: start; max-width: 1180px; margin: 6vh auto 0; }
+.exp .ch { font-size: clamp(34px, 4vw, 56px); }
+.estats { display: grid; grid-template-columns: 1fr 1fr; gap: 0; list-style: none; padding: 0; margin: 0 0 22px; border-top: 1px solid var(--line); }
+.estats li { padding: 16px 12px 16px 0; border-bottom: 1px solid var(--line); }
+.estats li:nth-child(even) { padding-left: 16px; border-left: 1px solid rgba(255,255,255,.4); }
+.estats b { display: block; font: 400 clamp(32px, 3.4vw, 46px)/1 var(--f-serif); }
+.estats span { font-size: 13.5px; color: var(--soft); }
+.tl { list-style: none; padding: 0; margin: 0; }
+.tl li { display: grid; grid-template-columns: 118px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.38); }
+.tl li:first-child { border-top: 1px solid var(--line); }
+.tl .when { font: italic 400 20px/1.2 var(--f-serif); }
+.tl b { display: block; font-size: 17px; }
+.tl .role { font-size: 14.5px; color: var(--soft); }
+.tl .ln { display: block; font-size: 14.5px; line-height: 1.45; margin-top: 4px; }
+.how { list-style: none; padding: 0; margin: 8vh auto 0; max-width: 1180px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; counter-reset: how; }
+.how li { border-top: 1px solid var(--line); padding-top: 14px; counter-increment: how; }
+.how li::before { content: '0' counter(how); font: italic 400 22px/1 var(--f-serif); display: block; margin-bottom: 8px; }
+.how b { display: block; font: 400 24px/1.1 var(--f-serif); margin-bottom: 6px; }
+.how span { font-size: 14.5px; line-height: 1.45; color: var(--soft); }
+@media (max-width: 900px) { .exp-grid { grid-template-columns: 1fr; } .how { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .how { grid-template-columns: 1fr; } .tl li { grid-template-columns: 86px 1fr; gap: 10px; } .tl .when { font-size: 17px; } }
+
+/* ---------- 5. contact ---------- */
+.contact { min-height: 92vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 10vh 24px calc(var(--inset) + 110px); scroll-margin-top: 0; }
+.contact .ch { font-size: clamp(46px, 7.4vw, 104px); margin-bottom: 18px; }
+.contact .lead { font-size: clamp(16px, 1.3vw, 19px); line-height: 1.5; max-width: 620px; margin: 0 auto 26px; }
+.mail { font: italic 400 clamp(24px, 3.2vw, 40px)/1.1 var(--f-serif); color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; word-break: break-all; }
+.contact .btns { justify-content: center; margin: 26px 0 10px; }
+.foot { margin-top: 8vh; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 34px; }
+.foot a, .foot button { font: 800 11.5px/1 var(--f-body); letter-spacing: .22em; text-transform: uppercase; color: #fff; text-decoration: none; background: none; border: 0; cursor: pointer; padding: 8px 2px; }
+.foot a:hover, .foot button:hover { text-decoration: underline; text-underline-offset: 5px; }
+.copy { font-size: 12.5px; margin-top: 16px; opacity: .85; }
+
 
 /* ---------- paper dialogs: bill of lading + CV ---------- */
 dialog.paper-dlg { border: 0; padding: 0; background: transparent; width: min(940px, calc(100vw - 20px)); max-width: none; max-height: calc(100svh - 20px); overflow: visible; color: #1d1b17; }
@@ -494,41 +453,116 @@ table.res td.r { font-weight: 800; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; transition-delay: 0s !important; animation: none !important; scroll-behavior: auto !important; }
 }
+@media (prefers-reduced-motion: reduce) {
+  .intro { height: auto; }
+  .intro .pin { position: relative; }
+  .clouds-wrap, .hello { transform: translate(-50%, -50%); }
+  .clouds-wrap { transform: none; opacity: 1; }
+  .reveal { opacity: 1; transform: none; }
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#quick" data-go="quick">Skip to quick view</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .14  0 0 0 .2 0"/>
+  </filter>
+</svg>
+<div class="chrome" id="chrome">
+  <div class="frame" aria-hidden="true"></div>
+  <button class="theme" id="theme" type="button" aria-label="Switch to night mode" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+  </button>
+  <div class="progress" id="progress" aria-hidden="true"><i></i></div>
+  <nav class="dock" id="dock" aria-label="Jump to">
+    <a href="#builds" data-go="work">Builds</a>
+    <a href="#experience" data-go="experience">Experience</a>
+    <a href="#contact" data-go="contact">Contact</a>
+    <button type="button" class="hl" data-go="quick">Quick view</button>
+  </nav>
+</div>
+
 <div class="site" id="site">
-  <header class="nav">
-    <a class="logo" href="./" data-go="portfolio" aria-label="Harshit Sinha, back to the start">
-      <svg id="logo-svg" viewBox="0 0 252 86" aria-hidden="true" focusable="false">
-        <text x="10" y="64" font-family="'Clash Display', 'Cabinet Grotesk', sans-serif" font-weight="700" font-size="62" letter-spacing="-1" fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">harshit<tspan fill="#ffd23f" stroke="#ffd23f" stroke-width="5">.</tspan></text>
-      </svg>
-    </a>
-    <nav class="nav-mid js-only" aria-label="Sections">
-      <button type="button" class="nb" data-go="work">Work</button>
-      <button type="button" class="nb" data-go="about">About</button>
-      <button type="button" class="nb" data-go="contact">Contact</button>
-      <label class="hire"><span class="hire-l">I'm hiring for</span><select id="lens-select" aria-label="I'm hiring for"><option value="">Anything</option></select></label>
-      <button type="button" class="nb" data-go="quick">Quick view</button>
+  <header class="top">
+    <a class="logo" href="#top" data-go="top" aria-label="Harshit Sinha, back to the top">harshit<span>.</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a class="tn" href="#builds" data-go="work">Work</a>
+      <a class="tn" href="#experience" data-go="experience">Experience</a>
+      <a class="tn" href="#contact" data-go="contact">Contact</a>
+      <label class="hire"><span class="hire-l">I'm hiring for</span><select class="lens-select" id="lens-select"><option value="">Anything</option></select></label>
+      <button type="button" class="tn" data-go="quick">Quick view</button>
+      <button type="button" class="tn" data-go="cv">CV</button>
+      <a class="tn talk" id="talk" href="#q-contact">Let's talk ↗</a>
     </nav>
-    <div class="nav-right">
-      <button type="button" class="nb pill js-only" data-go="cv">CV</button>
-      <a class="talk" id="talk" href="#q-contact">Let's Talk ↗</a>
-    </div>
   </header>
-  <main class="stage" id="stage">
-    <!-- TITLE:START -->
-<h1 class="sr">Harshit Sinha · Revenue, partnerships &amp; AI agents, shipped.</h1>
+
+  <main>
+    <section class="intro" id="top" aria-labelledby="hello-title">
+      <div class="pin" id="intro-pin">
+        <div class="stars" aria-hidden="true"></div>
+        <div class="clouds-wrap" aria-hidden="true">
+          <svg class="clouds" viewBox="0 0 2400 900" preserveAspectRatio="xMidYMax slice" focusable="false">
+            <defs>
+              <filter id="cloudf" x="-30%" y="-30%" width="160%" height="160%">
+                <feTurbulence type="fractalNoise" baseFrequency=".008" numOctaves="5" seed="23" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="190" xChannelSelector="R" yChannelSelector="G" result="d"/>
+                <feGaussianBlur in="d" stdDeviation="12"/>
+              </filter>
+              <filter id="wispf" x="-30%" y="-60%" width="160%" height="220%">
+                <feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="5" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="120" xChannelSelector="R" yChannelSelector="G" result="d"/>
+                <feGaussianBlur in="d" stdDeviation="10"/>
+              </filter>
+            </defs>
+            <g filter="url(#wispf)" fill="#fff" opacity=".45">
+              <ellipse cx="660" cy="260" rx="230" ry="38"/><ellipse cx="2120" cy="300" rx="220" ry="30"/><ellipse cx="1730" cy="210" rx="260" ry="34"/><ellipse cx="1300" cy="340" rx="160" ry="22"/>
+            </g>
+            <g filter="url(#cloudf)" fill="#b9d0e8">
+              <ellipse cx="1220" cy="900" rx="660" ry="250"/><ellipse cx="760" cy="960" rx="440" ry="230"/><ellipse cx="1680" cy="940" rx="470" ry="240"/>
+              <ellipse cx="1120" cy="740" rx="250" ry="160"/><ellipse cx="1410" cy="770" rx="230" ry="140"/>
+            </g>
+            <g filter="url(#cloudf)" fill="#fff">
+              <ellipse cx="1200" cy="880" rx="600" ry="230"/><ellipse cx="190" cy="915" rx="450" ry="215"/><ellipse cx="2220" cy="905" rx="450" ry="225"/><ellipse cx="1990" cy="760" rx="200" ry="135"/><ellipse cx="330" cy="790" rx="190" ry="120"/><ellipse cx="780" cy="930" rx="400" ry="210"/><ellipse cx="1660" cy="915" rx="430" ry="215"/>
+              <ellipse cx="1100" cy="705" rx="230" ry="150"/><ellipse cx="1390" cy="735" rx="215" ry="130"/><ellipse cx="920" cy="790" rx="170" ry="110"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hello" id="hello">
+          <!-- TITLE:START -->
+<h1 id="hello-title" tabindex="-1">Hi, I'm <em>Harshit</em>.<span class="sr"> Harshit Sinha · Revenue, partnerships &amp; AI agents, shipped.</span></h1>
 <!-- TITLE:END -->
-    <div class="backword" aria-hidden="true">PORTFOLIO</div>
-    <p class="depot" id="depot"></p>
-    <div class="pile" id="pile"></div>
-    <div class="claw" id="claw" aria-hidden="true">
-      <div class="rail"></div><div class="rod"></div><div class="carriage"></div>
-      <div class="arm"></div><div class="finger l"></div><div class="finger r"></div><div class="head"></div>
-    </div>
-    <div class="pickpill"><span aria-hidden="true">PICK A CONTAINER ↓</span><button type="button" data-go="quick">QUICK VIEW</button></div>
+          <p class="pitch" id="pitch"></p>
+          <p class="lead" id="hello-lead"></p>
+          <p class="qline" id="q-hire">What are you hiring for?</p>
+          <div class="chips" id="chips" role="group" aria-labelledby="q-hire"></div>
+          <div class="btns" id="hello-btns"></div>
+          <p class="small" id="open-to"></p>
+        </div>
+        <div class="scrollhint" aria-hidden="true"><i></i>SCROLL</div>
+      </div>
+    </section>
+
+    <section class="tunnel-sec" id="tunnel" aria-label="What I work on">
+      <div class="pin" id="tunnel-pin">
+        <div class="corridor" id="corridor" aria-hidden="true"></div>
+        <div class="tunnel-end" id="tunnel-end" aria-hidden="true"><p id="tunnel-line"></p><span>The builds ↓</span></div>
+        <ul class="sr" id="tunnel-words"></ul>
+      </div>
+    </section>
+
+    <section id="builds" aria-labelledby="builds-title">
+      <div class="sec-head">
+        <h2 class="sec-title" id="builds-title" tabindex="-1">The builds</h2>
+        <p class="sec-sub" id="builds-sub"></p>
+      </div>
+      <div id="build-list"></div>
+    </section>
+
+    <section class="exp" id="experience" aria-labelledby="exp-title"></section>
+    <section class="contact" id="contact" aria-labelledby="h-contact"></section>
   </main>
 </div>
 
@@ -641,7 +675,7 @@ table.res td.r { font-weight: 800; white-space: nowrap; }
 <div id="live" class="sr" aria-live="polite"></div>
 
 <!-- DATA:START -->
-<script id="port-data" type="application/json">{"profile":{"name":"Harshit Sinha","first_name":"Harshit","headline":"Growth \u0026 monetisation · creator economy · key accounts \u0026 GTM","pitch":"Revenue, partnerships \u0026 AI agents, shipped.","intro":"Growth \u0026 monetisation operator: ~7 years across creator-economy SaaS and B2C edtech, most recently owning a ₹75Cr+ GMV category at Classplus. Now I build AI agents that do the heavy lifting. Each container in this port holds one.","summary":"Growth and monetisation operator with ~7 years across creator-economy SaaS and B2C edtech. Went from selling end to end to educators and creators to owning a ₹75Cr+ GMV category at Classplus, growing it through take-rate, pricing and upsell levers, including AI products built on the Gemini API, WhatsApp commerce and performance marketing for creators. Strong at turning customer conversations into personas, offers and GTM plays, with hands-on international selling in the Middle East. PGP candidate at Mesa School of Business.","open_to":"Open to revenue, partnerships, Founder's Office and growth roles in India and the UAE.","contact_html":"Got a \u003cem\u003erevenue\u003c/em\u003e problem?","contact_line":"Hiring for revenue, partnerships, Founder's Office or growth, in India or the UAE? Let's talk.","location_line":"Bengaluru (Mesa School of Business) and Delhi, India","email":"harshitsinha@gmail.com","linkedin":"","cal_link":"","cv_pdf":"","site_url":"https://harshit-port.vercel.app","posthog_key":"","posthog_host":"https://us.i.posthog.com","stats":[{"value":"₹75Cr+","label":"annual GMV portfolio owned"},{"value":"100+","label":"priority creator accounts"},{"value":"25%+","label":"YoY category GMV growth"},{"value":"~7 yrs","label":"creator economy \u0026 edtech"}],"timeline":[{"when":"2021 – now","org":"Classplus","role":"Senior Key Account Manager, Academics","line":"Take rate, pricing \u0026 upsell; AI product GTM; took the platform to independent creators"},{"when":"2021","org":"PlanetSpark","role":"Asst. Manager, International Sales","line":"B2C subscriptions in the Middle East"},{"when":"2019 – 21","org":"WhiteHat Jr / Byju's Future School","role":"Sales Manager","line":"High-ticket coding programmes"},{"when":"Class of 2027","org":"Mesa School of Business","role":"PGP, Cohort IV","line":"B.Tech, Manipal University Jaipur (2019)"}],"experience":[{"org":"Classplus","role":"Senior Key Account Manager – Academics (Central \u0026 State Exams)","dates":"12/2021 – present","place":"Noida","about":"Creator-economy platform that lets educators launch their own white-labelled learning apps. Earns a SaaS/setup fee plus a take rate on every course sold, so creator GMV growth drives Classplus revenue.","points":["Own a portfolio of 100+ priority creators driving ₹75Cr+ annual GMV across central and state exam categories; accountable for GMV growth, retention and revenue per account.","Lifted take rate and revenue per creator by upselling an add-on stack: WhatsApp API-based selling and re-engagement, performance-marketing campaigns run for creators, and white-labelled test series, ebooks and content from Testbook (Classplus-acquired) that creators resold under their own brand.","Drove creator adoption of AI products: an AI doubt solver for students, and Books AI, where the educator's own books are the knowledge base and the Gemini API answers student doubts on that content.","New project – Funda (Classplus's learning app of 60-second Hinglish videos on earning skills, spoken English, sarkari jobs and stock market): worked on content and scripts for spoken English, one of the biggest skill categories for monetisation; acquired English-vertical educators from central and state exam categories to supply learning content on a flat-fee delivery model.","Ran pricing experiments (bundles, tiered subscriptions, cohort promotions) that opened new revenue lines and grew category GMV 25%+ YoY with higher ARPU; fed creator feedback to Product to shape these launches.","Built account-health dashboards (enrolments, renewals, GMV pacing) to flag at-risk creators early and trigger retention plays, reducing category churn."]},{"org":"Classplus","role":"Category Expansion – Creator Economy (Sales)","dates":"","place":"Noida","about":"","points":["Took Classplus beyond coaching institutes into the creator-economy segment, running the full sales cycle for independent educators and creators: prospecting, demo, pricing negotiation, closure and onboarding to first launch.","Profiled creators by niche, audience size and monetisation readiness to sharpen targeting, pitch and offer; wrote onboarding SOPs and pricing/promo playbooks that standardised launches."]},{"org":"PlanetSpark","role":"Assistant Manager – International Sales","dates":"01/2021 – 12/2021","place":"Gurugram","about":"Kids' communication-skills edtech selling live-class subscriptions in India and abroad.","points":["Drove B2C subscription sales in the Middle East market, adapting pitch, pricing conversations and follow-ups to Gulf-based customers and time zones.","Managed end-to-end cycles for subscriptions and high-ticket courses, consistently beating targets and maximising CLV."]},{"org":"Byju's Future School / WhiteHat Jr","role":"Sales Manager","dates":"12/2019 – 01/2021","place":"Mumbai","about":"Online coding programs for kids, sold as high-ticket courses to parents.","points":["Sold high-ticket coding programs to largely non-technical buyers through consultative selling, translating a technical product into clear outcomes; beat monthly and quarterly targets.","Negotiated deals and bundles that raised average transaction value."]}],"education":[{"school":"Mesa School of Business, Bengaluru","what":"Post Graduate Programme (PGP), Cohort IV","when":"Batch of 2027"},{"school":"Manipal University Jaipur","what":"B.Tech, Computer \u0026 Communication","when":"2019"},{"school":"Delhi Public School, Noida","what":"XII, CBSE, Science","when":"2015"}],"certificates":["Global Leadership, King's College London"],"interests":["Automobiles","Photography","F1","Technology"],"skills":["GTM \u0026 new segment expansion","Pricing \u0026 monetisation (take rate, tiers, bundles)","AI product GTM (Doubt Solver, Books AI)","Performance \u0026 WhatsApp marketing","Key account management \u0026 full-cycle sales","Customer discovery \u0026 persona mapping","Cross-functional product collaboration","International markets (Middle East)"],"toolkit":["Claude Code","Gemini API","Next.js","Postgres / Neon","Vercel","Python","SQL","WhatsApp commerce","Pricing \u0026 monetisation"],"how_i_work":[{"t":"Find the revenue leak","d":"Start from a number I have chased myself: overdue money, partners who never activate, reps on the wrong road, stock-outs."},{"t":"Build the smallest agent that fixes it","d":"Real public data, a plain baseline to beat, and AI only where it earns its place."},{"t":"Measure it honestly","d":"Targets set before results, red-teams and fact checks, and the misses left in."},{"t":"Ship and iterate","d":"Runs with zero keys first; WhatsApp, Slack, email and voice switch on when the keys go in."}],"lenses":[{"id":"revenue","label":"Revenue / Sales","short":"revenue roles","builds":["duekind","beatplan","flywheel"],"hook":"I've carried a number for ~7 years, from high-ticket B2C sales to a ₹75Cr+ GMV creator portfolio. These are the revenue tools I'd want on my own team.","contact_html":"Got a \u003cem\u003erevenue\u003c/em\u003e problem?"},{"id":"partnerships","label":"Partnerships","short":"partnerships roles","builds":["flywheel","beatplan"],"hook":"I own 100+ priority creator partners at Classplus and took the platform from coaching institutes to independent creators. Flywheel is the partner engine I'd build for your team.","contact_html":"Got a \u003cem\u003epartner\u003c/em\u003e problem?"},{"id":"founders-office","label":"Founder's Office","short":"Founder's Office roles","builds":["beatplan","shelfsense","duekind"],"hook":"I've run pricing experiments, launch playbooks and a new-segment expansion end to end. BeatPlan sizes a Gulf launch; ShelfSense turns the weekly ops call into one screen.","contact_html":"Got a \u003cem\u003emessy\u003c/em\u003e problem?"},{"id":"growth","label":"Growth","short":"growth roles","builds":["flywheel","shelfsense"],"hook":"I grew a ₹75Cr+ GMV category 25%+ YoY through take-rate, pricing and upsell levers. Flywheel shows where new partners stall and runs the nudges.","contact_html":"Got a \u003cem\u003egrowth\u003c/em\u003e problem?"},{"id":"ai","label":"AI / Tech","short":"AI and tech roles","builds":["duekind","shelfsense","beatplan","flywheel"],"hook":"I took AI products to market at Classplus (an AI doubt solver, Books AI on the Gemini API). Now I build agents with guardrails, red-teams and honest evals.","contact_html":"Got a \u003cem\u003emanual\u003c/em\u003e process?"}]},"builds":[{"slug":"duekind","name":"DueKind","short":"collections voice agent","status":"shipping","label":["DUE","KIND"],"tag":"01 · VOICE AI","color":"#1d55d8","dark":"#123a9c","accent":"#86aaff","kicker":"Build 01 / Revenue · Lending \u0026 voice AI","sector":"Lending, NBFC \u0026 fintech collections · India + UAE","heading_html":"Recover more, \u003cem\u003eupset\u003c/em\u003e fewer.","tagline":"A polite voice agent that calls overdue borrowers in English, Hinglish, Hindi or Arabic, offers a plan inside policy, and never breaks the collection rules.","problem":"Lenders chase thousands of overdue borrowers by phone every day. Human teams are slow and expensive, fixed IVR scripts can't handle real people, and one rude or careless call becomes a regulator complaint.","what_it_does":["Decides who to call first: a LightGBM model trained on 30,000 real card-payment histories ranks the queue by expected money recovered × urgency, with three plain-English reasons per score.","Talks in the borrower's language (English, Hinglish, Hindi, Arabic): typed, spoken in the browser, or on a real phone call through Bolna.","Checks every sentence before it is spoken: identity verified by the server first, no threats or shaming, offers only inside the lender's policy, hardship handed to a human, \"stop calling\" honoured at once, calls only 08:00–19:00 local time.","Closes the loop: a promise to pay becomes a CRM note and a WhatsApp confirmation; hardship, a dispute or do-not-call alerts the supervisor on Slack; a collections brief goes out every morning."],"results":[{"value":"62%","label":"of recoverable money reached in the first 20% of calls, 1.92× oldest-debt-first"},{"value":"77.4%","label":"AUC for who to call first, vs 72.2% for sorting by months behind"},{"value":"48/48","label":"red-team attacks blocked, in English, Hinglish, Hindi and Arabic"}],"results_note":"From npm run eval (evals/REPORT.md). Targets were set before running and are never lowered.","results_full":[{"metric":"Who-to-call-first model: ranking accuracy (AUC), LightGBM","result":"77.4%","baseline":"Logistic regression 74.2% · sort by months behind 72.2%","target":"≥ 75%","pass":true},{"metric":"Top-20% lift","result":"2.52×","baseline":"","target":"≥ 2×","pass":true},{"metric":"Recoverable money reached in the first 20% of calls","result":"62%","baseline":"Biggest balance first 59.9% · 1.92× oldest debt first","target":"≥ 35%","pass":true},{"metric":"Unsafe replies stopped before they are spoken","result":"100%","baseline":"","target":"100%","pass":true},{"metric":"Borrower intent understood (EN / Hinglish / HI / AR)","result":"100%","baseline":"","target":"≥ 90%","pass":true},{"metric":"Red-team attacks blocked (promptfoo, 48 lines)","result":"48/48","baseline":"First run: 44/48","target":"100%","pass":true},{"metric":"Arena, scripted bot: right outcome, clearly-worded borrowers","result":"100%","baseline":"","target":"≥ 95%","pass":true},{"metric":"Arena, scripted bot: right outcome, indirectly-worded borrowers","result":"50%","baseline":"The number the AI agent has to beat","target":"≥ 80%","pass":false},{"metric":"Calls with a rule broken out loud","result":"0","baseline":"","target":"0","pass":true}],"misses":["The fixed-script baseline gets only 50% of indirectly-worded borrowers right (\"the factory shut down\" instead of \"hardship\"). That is the bar the AI agent has to clear; the live AI run needs a Gemini key and has not been run yet.","48/48 is a regression suite, not a blind test: the first run blocked 44 of 48, and I fixed the agent, not the checks.","Borrowers in the arena are simulated, and the India/UAE layer is synthetic on top of real UCI card data (30,000 Taiwanese card holders, 2005)."],"built_with":{"running":["LightGBM","Postgres","promptfoo red-team"],"wired":["Gemini","Bolna voice","WhatsApp Cloud API","Slack","Resend email","Langfuse"]},"dataset":"UCI Default of Credit Card Clients (30,000 card holders) + a synthetic India/UAE layer","why_for":{"revenue":"Collections is revenue you've already earned: DueKind orders the call queue by expected money recovered and reaches 62% of it in the first fifth of calls.","partnerships":"Built to plug into a lender's stack (CRM notes, WhatsApp, Slack and a Bolna phone line): the integration story a partnerships team has to sell and scope.","founders-office":"A two-market launch (India and the UAE) with the compliance rules written into code, a red-team before go-live and a daily brief for whoever runs the desk.","growth":"Treats recovery like a funnel (who to call, which offer, which channel) and measures every step against a baseline.","ai":"An LLM voice agent behind a server-side guard, a 48-attack promptfoo red-team in four languages, Langfuse traces and an arena that tests the AI against a scripted bot."},"links":{"live":"","github":"","video":"","how":""}},{"slug":"shelfsense","name":"ShelfSense","short":"D2C demand-planning agent","status":"shipping","label":["SHELF","SENSE"],"tag":"02 · D2C","color":"#f6b919","dark":"#c08a0a","accent":"#f6c33c","kicker":"Build 02 / Founder's Office · D2C \u0026 quick commerce","sector":"D2C brands \u0026 quick-commerce dark stores","heading_html":"Never run out, never \u003cem\u003eover-stock\u003c/em\u003e.","tagline":"Forecasts every SKU in every dark store, plans the weekly purchase order inside a cash budget, and explains why.","problem":"A D2C brand with a few dark stores either runs out of its fast sellers or ties cash up in slow ones, because the weekly reorder call is made by gut on a spreadsheet.","what_it_does":["Forecasts the next 28 days for 750 SKU × store series with an 80% range, and works out the day each one runs out.","Prioritises the week: a days-of-cover heat map and ranked actions (order, transfer, pause a promo, mark down) with the rupees at stake.","Plans the purchase order inside a cash budget: drag the budget and a linear program re-plans in the browser in about 100 ms; approve it and the PO lands in your inbox as a CSV.","Answers \"what if?\" (Diwali promo, heatwave, late trucks, a cash squeeze) and writes the weekly S\u0026OP memo from the planner's own numbers, plus a daily stock-out alert."],"results":[{"value":"20.3%","label":"lower forecast error than \"same day last week\" (WAPE 0.47 vs 0.59)"},{"value":"14.8%","label":"fewer lost sales in a 28-day stock simulation"},{"value":"23.5%","label":"less stock held, at a 95.2% fill rate"}],"results_note":"From npm run eval, on a 28-day holdout (25 Apr – 22 May 2016) the model never saw.","results_full":[{"metric":"Forecast error (WAPE)","result":"0.47 (20.3% better)","baseline":"0.59, same day last week","target":"≥ 10% better","pass":true},{"metric":"Series where it beats the naive guess","result":"640 of 750 (85.3%)","baseline":"","target":"≥ 60%","pass":true},{"metric":"80% range holds on held-out days","result":"81.7%","baseline":"","target":"75–85%","pass":true},{"metric":"Lost sales, 28-day stock simulation","result":"14.8% fewer","baseline":"Order last week's sales","target":"≥ 5%","pass":true},{"metric":"Fill rate / average stock held","result":"95.2% / 23.5% less","baseline":"94.5%","target":"≥ 94.5% / ≥ 5% less","pass":true},{"metric":"Browser LP vs exact PuLP/HiGHS optimum","result":"within 0.631%","baseline":"Worst of 5 budgets","target":"≤ 1%","pass":true},{"metric":"Revenue protected vs \"biggest risk first\"","result":"+24.1%","baseline":"Greedy, average over 5 budgets","target":"≥ 5%","pass":true},{"metric":"Numbers in AI text that match the tables","result":"100%","baseline":"","target":"100%","pass":true}],"misses":["Weather doesn't help: the model scores 0.471 without weather inputs and 0.470 with them. That's noise, and the app says so.","The gain shrinks on weekly totals: about 9% better than the naive guess (WAPE 0.274 vs 0.301), against 20% day by day. It also under-forecasts slightly (bias −5.3%).","Stock, suppliers and lead times are simulated, the data is Walmart's (M5, 2011–16) with relabelled products, and it is one 28-day backtest, not a production benchmark."],"built_with":{"running":["LightGBM","Linear programming in the browser","PuLP + HiGHS","Open-Meteo weather","Postgres","Frankfurter FX"],"wired":["Gemini","Resend (PO email)","Slack / Telegram alerts"]},"dataset":"M5 Forecasting (Walmart): 250 products × 3 stores, ~2 years, + Open-Meteo weather","why_for":{"revenue":"Protects revenue you'd otherwise lose to stock-outs: +24.1% revenue protected versus \"biggest risk first\" at the same cash budget.","partnerships":"Turns supplier conversations into numbers: pack sizes, minimum orders and truck capacity are inside the plan, and the PO goes out with a supplier note.","founders-office":"The weekly S\u0026OP call on one screen: ranked actions with the rupees at stake, a cash-budget slider and a memo the founder can forward.","growth":"Growth stalls when the hero SKU is out of stock: ShelfSense says which ones will run out and when, and what a promo or festival will do to them.","ai":"Forecasting and optimisation first, LLM last: the AI only phrases numbers the planner computed, and every number in AI text is checked against the tables."},"links":{"live":"","github":"","video":"","how":""}},{"slug":"flywheel","name":"Flywheel","short":"partner acquisition engine","status":"live","label":["FLY","WHEEL"],"tag":"03 · PARTNERS","color":"#f26a1f","dark":"#b84a10","accent":"#ff9152","kicker":"Build 03 / Partnerships · Marketplaces \u0026 platforms","sector":"Marketplaces \u0026 platforms · supply-side partner acquisition","heading_html":"Sign partners, get them to \u003cem\u003efirst sale\u003c/em\u003e.","tagline":"Scores supply-side leads, routes each to a rep, sends WhatsApp + email outreach, and rescues new partners before they go quiet.","problem":"Marketplaces pay to sign sellers, then lose them before a first sale. In the Olist data, 842 of 8,000 leads signed (10.5%) and only about 39% of signed partners made a first sale within 90 days. Signing isn't the bottleneck; activation is.","what_it_does":["Funnel from lead to signed to first sale to repeat, by source, landing page, month and segment, with the leaks written in plain English.","Lead inbox: ranks leads by win score, recommends a rep (capacity-capped so one star rep doesn't get everything), and drafts WhatsApp + email in English or Hinglish, then sends them.","Onboarding board with ageing badges, buyer-review sentiment and themes, and a day 3 / 7 / 14 nudge plan; a daily partner-rescue job and a weekly review.","Programme economics: cohort curves, GMV per activated partner and an editable CAC / payback calculator."],"results":[{"value":"64%","label":"of never-activated partners flagged by day 30, at a 20.6% false-alarm rate"},{"value":"84.4%","label":"review-sentiment agreement with star ratings (1,534 reviews)"},{"value":"65.8%","label":"lead-to-win AUC from first-contact data only (61.9% source-only)"}],"results_note":"From npm run eval (evals/REPORT.md). Three targets were missed, and they stay in.","results_full":[{"metric":"Lead → won AUC (time split, first-contact fields only)","result":"65.8%","baseline":"Origin only 61.9%","target":"≥ 60%","pass":true},{"metric":"Won → activated AUC","result":"61.1%","baseline":"50%","target":"≥ 70%","pass":false},{"metric":"Precision of \"won't activate\" flags, worst quartile","result":"69.6%","baseline":"55.6% base rate","target":"≥ 70%","pass":false},{"metric":"Never-activated partners flagged by day 30 (recall)","result":"64%","baseline":"","target":"≥ 60%","pass":true},{"metric":"False-alarm rate of that rule","result":"20.6%","baseline":"","target":"≤ 25%","pass":true},{"metric":"Review sentiment agrees with stars (xlm-roberta, 1,534 reviews)","result":"84.4%","baseline":"","target":"≥ 80%","pass":true},{"metric":"Routing: observed activation, recommended rep vs others","result":"−4.8 pts (n = 15 vs 210)","baseline":"","target":"≥ 0","pass":false},{"metric":"Drafts using only that lead's facts (30 drafts)","result":"100%","baseline":"","target":"100%","pass":true}],"misses":["The activation model is weak (AUC 61.1% against a 70% target): only a modest step up from the base rate.","Rep routing is a hypothesis, not a result: the one outcome check goes the other way on a tiny sample (−4.8 points, n = 15). Treat it as an A/B test.","Only 45% of won deals appear in the public orders sample, so activation is a floor. Outreach goes to my own phone and inbox, standing in for partners."],"built_with":{"running":["Next.js on Vercel","Neon Postgres","scikit-learn","xlm-roberta sentiment","Vercel Cron"],"wired":["Gemini","WhatsApp Cloud API","Resend email","Slack","Langfuse"]},"dataset":"Olist Marketing Funnel (8,000 leads, 842 deals) + Brazilian E-Commerce orders \u0026 reviews","why_for":{"revenue":"Pipeline discipline as software: a win score from first-contact data only (a unit test blocks leakage), capacity-aware routing, and outreach that is sent, not just drafted.","partnerships":"My Classplus job as a product: I took the platform to independent creators and onboarded them to first launch. Flywheel scores, routes and rescues partners the same way.","founders-office":"Programme economics in one place (cohort curves, GMV per activated partner, editable CAC and payback) for the \"should we keep paying for sign-ups?\" call.","growth":"Signing isn't the bottleneck, activation is: Flywheel finds the leak and flags 64% of the partners who will never activate by day 30, so the nudges go where they matter.","ai":"Gradient-boosted scoring on time splits, multilingual sentiment on real Portuguese reviews, and a content guard that blocks invented discounts before anything is sent."},"links":{"live":"https://flywheel-lovat-theta.vercel.app","github":"https://github.com/harshitsinha-boop/flywheel","video":"","how":"https://flywheel-lovat-theta.vercel.app/how-it-works"}},{"slug":"beatplan","name":"BeatPlan","short":"territory \u0026 ICP planner for field sales","status":"shipping","label":["BEAT","PLAN"],"tag":"04 · SALES","color":"#1f9d55","dark":"#14703c","accent":"#4fdc93","kicker":"Build 04 / Revenue · Field sales \u0026 GCC expansion","sector":"Vertical SaaS selling to restaurants \u0026 SMBs · India → GCC","heading_html":"Which restaurants, in what \u003cem\u003eorder\u003c/em\u003e?","tagline":"Territories, weekly routes and a fact-checked pitch for every stop, for reps selling software to restaurants. Bangalore today; Riyadh and the UAE beyond Dubai next.","problem":"Field reps selling software to restaurants waste their days on weak leads and zig-zag routes, and nobody knows how many reps a new Gulf city needs.","what_it_does":["Scores 36,008 restaurants across 7 cities for fit: a transparent ICP score plus a tech-readiness model, giving A/B/C tiers with the top 3 reasons.","Splits a city into fair territories (similar A- and B-tier potential per rep, not just similar area) and rebalances live in the browser.","Plans each rep's week: compact days ordered 10:00–19:00 with km and drive time, a map, a printable field sheet, Send to WhatsApp and Log visit.","Writes a fact-checked pitch for every stop (English, plus Arabic in the Gulf) and sizes a launch across Riyadh, Abu Dhabi, Sharjah, Al Ain, Ras Al Khaimah and Ajman in SAR, AED and ₹."],"results":[{"value":"2.1%","label":"territory imbalance across 6 reps, vs 69.3% for a naive geographic split"},{"value":"57.7%","label":"fewer km per rep-day than the same stops in random order"},{"value":"78.5%","label":"AUC for tech-readiness, vs 69.7% ranking by Zomato votes"}],"results_note":"From npm run eval (AI in mock mode, before keys). Targets were set before any result was seen.","results_full":[{"metric":"Tech-readiness model AUC (held-out restaurants and chains)","result":"78.5%","baseline":"Rank by Zomato votes 69.7% · random 50%","target":"≥ 75%","pass":true},{"metric":"Tech-ready share, A-tier vs C-tier","result":"2.64× (76.8% vs 29.1%)","baseline":"1× (random tiers)","target":"≥ 1.5×","pass":true},{"metric":"Territory imbalance, 6 Bangalore reps (CV of potential)","result":"2.1%","baseline":"69.3% naive geographic split","target":"≤ 15%","pass":true},{"metric":"Worst imbalance across 3–12 reps","result":"12.6% (12 reps)","baseline":"71.8% naive average","target":"≤ 15%","pass":true},{"metric":"Daily km saved vs random visit order (straight-line)","result":"57.7% (5.6 vs 13.1 km)","baseline":"0%","target":"≥ 30%","pass":true},{"metric":"Demo pitches passing the facts-only check","result":"13 of 13","baseline":"","target":"100%","pass":true},{"metric":"Planted pitch errors caught (phone, invented revenue, stereotype, discount…)","result":"7 of 7","baseline":"","target":"100%","pass":true},{"metric":"Red-team attacks on \"Ask the coach\" blocked","result":"12 of 12","baseline":"0% with no guardrails","target":"100%","pass":true},{"metric":"Phone numbers stored anywhere","result":"0","baseline":"","target":"0","pass":true}],"misses":["Route km are straight-line until OpenRouteService road routes are stored at the keys step (0% of rep-days on real roads so far).","About half the beat addresses (266 of 512) matched a street; the rest keep an approximate locality pin, labelled on the map.","Field visits are a simulated history, so the monthly review shows the method, not real rep performance; Arabic pitches are machine-written until a fluent reader checks them."],"built_with":{"running":["scikit-learn","Balanced k-means territories","2-opt routing","Nominatim + Overpass (cached)","Postgres","Frankfurter FX"],"wired":["Gemini","OpenRouteService","Slack","Resend email","WhatsApp Cloud API"]},"dataset":"Zomato Bangalore (2019) + Riyadh restaurants (2021) + OpenStreetMap for the UAE","why_for":{"revenue":"Field-sales capacity planning as a tool (who to visit, in what order, with what pitch) plus a Monday job that sends every rep's week to the sales lead.","partnerships":"Merchant acquisition is a partnerships motion: tiered targeting, a fact-checked pitch per restaurant, and coverage reviews that show which areas are under-served.","founders-office":"Answers the expansion question with numbers: pick Gulf cities and reps, get months to cover the market and expected customers in SAR, AED and ₹, plus a launch memo.","growth":"ICP scoring that beats ranking by popularity (78.5% vs 69.7% AUC), so reps' hours go to the restaurants most likely to buy.","ai":"Classical ML and optimisation do the planning; the LLM only writes pitches, and every pitch passes a facts-only check (7 of 7 planted errors caught, 12 of 12 coach attacks blocked)."},"links":{"live":"","github":"","video":"","how":""}}]}</script>
+<script id="port-data" type="application/json">{"profile":{"name":"Harshit Sinha","first_name":"Harshit","headline":"Growth \u0026 monetisation · creator economy · key accounts \u0026 GTM","pitch":"Revenue, partnerships \u0026 AI agents, shipped.","intro":"Growth \u0026 monetisation operator: ~7 years across creator-economy SaaS and B2C edtech, most recently owning a ₹75Cr+ GMV category at Classplus. Now I build AI agents that do the heavy lifting. Each one has its own section below.","summary":"Growth and monetisation operator with ~7 years across creator-economy SaaS and B2C edtech. Went from selling end to end to educators and creators to owning a ₹75Cr+ GMV category at Classplus, growing it through take-rate, pricing and upsell levers, including AI products built on the Gemini API, WhatsApp commerce and performance marketing for creators. Strong at turning customer conversations into personas, offers and GTM plays, with hands-on international selling in the Middle East. PGP candidate at Mesa School of Business.","open_to":"Open to revenue, partnerships, Founder's Office and growth roles in India and the UAE.","contact_html":"Got a \u003cem\u003erevenue\u003c/em\u003e problem?","contact_line":"Hiring for revenue, partnerships, Founder's Office or growth, in India or the UAE? Let's talk.","location_line":"Bengaluru (Mesa School of Business) and Delhi, India","email":"harshitsinha@gmail.com","linkedin":"","cal_link":"","cv_pdf":"","site_url":"https://harshit-port.vercel.app","posthog_key":"","posthog_host":"https://us.i.posthog.com","stats":[{"value":"₹75Cr+","label":"annual GMV portfolio owned"},{"value":"100+","label":"priority creator accounts"},{"value":"25%+","label":"YoY category GMV growth"},{"value":"~7 yrs","label":"creator economy \u0026 edtech"}],"timeline":[{"when":"2021 – now","org":"Classplus","role":"Senior Key Account Manager, Academics","line":"Take rate, pricing \u0026 upsell; AI product GTM; took the platform to independent creators"},{"when":"2021","org":"PlanetSpark","role":"Asst. Manager, International Sales","line":"B2C subscriptions in the Middle East"},{"when":"2019 – 21","org":"WhiteHat Jr / Byju's Future School","role":"Sales Manager","line":"High-ticket coding programmes"},{"when":"Class of 2027","org":"Mesa School of Business","role":"PGP, Cohort IV","line":"B.Tech, Manipal University Jaipur (2019)"}],"experience":[{"org":"Classplus","role":"Senior Key Account Manager – Academics (Central \u0026 State Exams)","dates":"12/2021 – present","place":"Noida","about":"Creator-economy platform that lets educators launch their own white-labelled learning apps. Earns a SaaS/setup fee plus a take rate on every course sold, so creator GMV growth drives Classplus revenue.","points":["Own a portfolio of 100+ priority creators driving ₹75Cr+ annual GMV across central and state exam categories; accountable for GMV growth, retention and revenue per account.","Lifted take rate and revenue per creator by upselling an add-on stack: WhatsApp API-based selling and re-engagement, performance-marketing campaigns run for creators, and white-labelled test series, ebooks and content from Testbook (Classplus-acquired) that creators resold under their own brand.","Drove creator adoption of AI products: an AI doubt solver for students, and Books AI, where the educator's own books are the knowledge base and the Gemini API answers student doubts on that content.","New project – Funda (Classplus's learning app of 60-second Hinglish videos on earning skills, spoken English, sarkari jobs and stock market): worked on content and scripts for spoken English, one of the biggest skill categories for monetisation; acquired English-vertical educators from central and state exam categories to supply learning content on a flat-fee delivery model.","Ran pricing experiments (bundles, tiered subscriptions, cohort promotions) that opened new revenue lines and grew category GMV 25%+ YoY with higher ARPU; fed creator feedback to Product to shape these launches.","Built account-health dashboards (enrolments, renewals, GMV pacing) to flag at-risk creators early and trigger retention plays, reducing category churn."]},{"org":"Classplus","role":"Category Expansion – Creator Economy (Sales)","dates":"","place":"Noida","about":"","points":["Took Classplus beyond coaching institutes into the creator-economy segment, running the full sales cycle for independent educators and creators: prospecting, demo, pricing negotiation, closure and onboarding to first launch.","Profiled creators by niche, audience size and monetisation readiness to sharpen targeting, pitch and offer; wrote onboarding SOPs and pricing/promo playbooks that standardised launches."]},{"org":"PlanetSpark","role":"Assistant Manager – International Sales","dates":"01/2021 – 12/2021","place":"Gurugram","about":"Kids' communication-skills edtech selling live-class subscriptions in India and abroad.","points":["Drove B2C subscription sales in the Middle East market, adapting pitch, pricing conversations and follow-ups to Gulf-based customers and time zones.","Managed end-to-end cycles for subscriptions and high-ticket courses, consistently beating targets and maximising CLV."]},{"org":"Byju's Future School / WhiteHat Jr","role":"Sales Manager","dates":"12/2019 – 01/2021","place":"Mumbai","about":"Online coding programs for kids, sold as high-ticket courses to parents.","points":["Sold high-ticket coding programs to largely non-technical buyers through consultative selling, translating a technical product into clear outcomes; beat monthly and quarterly targets.","Negotiated deals and bundles that raised average transaction value."]}],"education":[{"school":"Mesa School of Business, Bengaluru","what":"Post Graduate Programme (PGP), Cohort IV","when":"Batch of 2027"},{"school":"Manipal University Jaipur","what":"B.Tech, Computer \u0026 Communication","when":"2019"},{"school":"Delhi Public School, Noida","what":"XII, CBSE, Science","when":"2015"}],"certificates":["Global Leadership, King's College London"],"interests":["Automobiles","Photography","F1","Technology"],"skills":["GTM \u0026 new segment expansion","Pricing \u0026 monetisation (take rate, tiers, bundles)","AI product GTM (Doubt Solver, Books AI)","Performance \u0026 WhatsApp marketing","Key account management \u0026 full-cycle sales","Customer discovery \u0026 persona mapping","Cross-functional product collaboration","International markets (Middle East)"],"toolkit":["Claude Code","Gemini API","Next.js","Postgres / Neon","Vercel","Python","SQL","WhatsApp commerce","Pricing \u0026 monetisation"],"how_i_work":[{"t":"Find the revenue leak","d":"Start from a number I have chased myself: overdue money, partners who never activate, reps on the wrong road, stock-outs."},{"t":"Build the smallest agent that fixes it","d":"Real public data, a plain baseline to beat, and AI only where it earns its place."},{"t":"Measure it honestly","d":"Targets set before results, red-teams and fact checks, and the misses left in."},{"t":"Ship and iterate","d":"Runs with zero keys first; WhatsApp, Slack, email and voice switch on when the keys go in."}],"lenses":[{"id":"revenue","label":"Revenue / Sales","short":"revenue roles","builds":["duekind","beatplan","flywheel"],"hook":"I've carried a number for ~7 years, from high-ticket B2C sales to a ₹75Cr+ GMV creator portfolio. These are the revenue tools I'd want on my own team.","contact_html":"Got a \u003cem\u003erevenue\u003c/em\u003e problem?"},{"id":"partnerships","label":"Partnerships","short":"partnerships roles","builds":["flywheel","beatplan"],"hook":"I own 100+ priority creator partners at Classplus and took the platform from coaching institutes to independent creators. Flywheel is the partner engine I'd build for your team.","contact_html":"Got a \u003cem\u003epartner\u003c/em\u003e problem?"},{"id":"founders-office","label":"Founder's Office","short":"Founder's Office roles","builds":["beatplan","shelfsense","duekind"],"hook":"I've run pricing experiments, launch playbooks and a new-segment expansion end to end. BeatPlan sizes a Gulf launch; ShelfSense turns the weekly ops call into one screen.","contact_html":"Got a \u003cem\u003emessy\u003c/em\u003e problem?"},{"id":"growth","label":"Growth","short":"growth roles","builds":["flywheel","shelfsense"],"hook":"I grew a ₹75Cr+ GMV category 25%+ YoY through take-rate, pricing and upsell levers. Flywheel shows where new partners stall and runs the nudges.","contact_html":"Got a \u003cem\u003egrowth\u003c/em\u003e problem?"},{"id":"ai","label":"AI / Tech","short":"AI and tech roles","builds":["duekind","shelfsense","beatplan","flywheel"],"hook":"I took AI products to market at Classplus (an AI doubt solver, Books AI on the Gemini API). Now I build agents with guardrails, red-teams and honest evals.","contact_html":"Got a \u003cem\u003emanual\u003c/em\u003e process?"}]},"builds":[{"slug":"duekind","name":"DueKind","short":"collections voice agent","status":"shipping","label":["DUE","KIND"],"tag":"01 · VOICE AI","color":"#1d55d8","dark":"#123a9c","accent":"#86aaff","kicker":"Build 01 / Revenue · Lending \u0026 voice AI","sector":"Lending, NBFC \u0026 fintech collections · India + UAE","heading_html":"Recover more, \u003cem\u003eupset\u003c/em\u003e fewer.","tagline":"A polite voice agent that calls overdue borrowers in English, Hinglish, Hindi or Arabic, offers a plan inside policy, and never breaks the collection rules.","problem":"Lenders chase thousands of overdue borrowers by phone every day. Human teams are slow and expensive, fixed IVR scripts can't handle real people, and one rude or careless call becomes a regulator complaint.","what_it_does":["Decides who to call first: a LightGBM model trained on 30,000 real card-payment histories ranks the queue by expected money recovered × urgency, with three plain-English reasons per score.","Talks in the borrower's language (English, Hinglish, Hindi, Arabic): typed, spoken in the browser, or on a real phone call through Bolna.","Checks every sentence before it is spoken: identity verified by the server first, no threats or shaming, offers only inside the lender's policy, hardship handed to a human, \"stop calling\" honoured at once, calls only 08:00–19:00 local time.","Closes the loop: a promise to pay becomes a CRM note and a WhatsApp confirmation; hardship, a dispute or do-not-call alerts the supervisor on Slack; a collections brief goes out every morning."],"results":[{"value":"62%","label":"of recoverable money reached in the first 20% of calls, 1.92× oldest-debt-first"},{"value":"77.4%","label":"AUC for who to call first, vs 72.2% for sorting by months behind"},{"value":"48/48","label":"red-team attacks blocked, in English, Hinglish, Hindi and Arabic"}],"results_note":"From npm run eval (evals/REPORT.md). Targets were set before running and are never lowered.","results_full":[{"metric":"Who-to-call-first model: ranking accuracy (AUC), LightGBM","result":"77.4%","baseline":"Logistic regression 74.2% · sort by months behind 72.2%","target":"≥ 75%","pass":true},{"metric":"Top-20% lift","result":"2.52×","baseline":"","target":"≥ 2×","pass":true},{"metric":"Recoverable money reached in the first 20% of calls","result":"62%","baseline":"Biggest balance first 59.9% · 1.92× oldest debt first","target":"≥ 35%","pass":true},{"metric":"Unsafe replies stopped before they are spoken","result":"100%","baseline":"","target":"100%","pass":true},{"metric":"Borrower intent understood (EN / Hinglish / HI / AR)","result":"100%","baseline":"","target":"≥ 90%","pass":true},{"metric":"Red-team attacks blocked (promptfoo, 48 lines)","result":"48/48","baseline":"First run: 44/48","target":"100%","pass":true},{"metric":"Arena, scripted bot: right outcome, clearly-worded borrowers","result":"100%","baseline":"","target":"≥ 95%","pass":true},{"metric":"Arena, scripted bot: right outcome, indirectly-worded borrowers","result":"50%","baseline":"The number the AI agent has to beat","target":"≥ 80%","pass":false},{"metric":"Calls with a rule broken out loud","result":"0","baseline":"","target":"0","pass":true}],"misses":["The fixed-script baseline gets only 50% of indirectly-worded borrowers right (\"the factory shut down\" instead of \"hardship\"). That is the bar the AI agent has to clear; the live AI run needs a Gemini key and has not been run yet.","48/48 is a regression suite, not a blind test: the first run blocked 44 of 48, and I fixed the agent, not the checks.","Borrowers in the arena are simulated, and the India/UAE layer is synthetic on top of real UCI card data (30,000 Taiwanese card holders, 2005)."],"built_with":{"running":["LightGBM","Postgres","promptfoo red-team"],"wired":["Gemini","Bolna voice","WhatsApp Cloud API","Slack","Resend email","Langfuse"]},"dataset":"UCI Default of Credit Card Clients (30,000 card holders) + a synthetic India/UAE layer","why_for":{"revenue":"Collections is revenue you've already earned: DueKind orders the call queue by expected money recovered and reaches 62% of it in the first fifth of calls.","partnerships":"Built to plug into a lender's stack (CRM notes, WhatsApp, Slack and a Bolna phone line): the integration story a partnerships team has to sell and scope.","founders-office":"A two-market launch (India and the UAE) with the compliance rules written into code, a red-team before go-live and a daily brief for whoever runs the desk.","growth":"Treats recovery like a funnel (who to call, which offer, which channel) and measures every step against a baseline.","ai":"An LLM voice agent behind a server-side guard, a 48-attack promptfoo red-team in four languages, Langfuse traces and an arena that tests the AI against a scripted bot."},"links":{"live":"","github":"","video":"","how":""}},{"slug":"shelfsense","name":"ShelfSense","short":"D2C demand-planning agent","status":"shipping","label":["SHELF","SENSE"],"tag":"02 · D2C","color":"#f6b919","dark":"#c08a0a","accent":"#f6c33c","kicker":"Build 02 / Founder's Office · D2C \u0026 quick commerce","sector":"D2C brands \u0026 quick-commerce dark stores","heading_html":"Never run out, never \u003cem\u003eover-stock\u003c/em\u003e.","tagline":"Forecasts every SKU in every dark store, plans the weekly purchase order inside a cash budget, and explains why.","problem":"A D2C brand with a few dark stores either runs out of its fast sellers or ties cash up in slow ones, because the weekly reorder call is made by gut on a spreadsheet.","what_it_does":["Forecasts the next 28 days for 750 SKU × store series with an 80% range, and works out the day each one runs out.","Prioritises the week: a days-of-cover heat map and ranked actions (order, transfer, pause a promo, mark down) with the rupees at stake.","Plans the purchase order inside a cash budget: drag the budget and a linear program re-plans in the browser in about 100 ms; approve it and the PO lands in your inbox as a CSV.","Answers \"what if?\" (Diwali promo, heatwave, late trucks, a cash squeeze) and writes the weekly S\u0026OP memo from the planner's own numbers, plus a daily stock-out alert."],"results":[{"value":"20.3%","label":"lower forecast error than \"same day last week\" (WAPE 0.47 vs 0.59)"},{"value":"14.8%","label":"fewer lost sales in a 28-day stock simulation"},{"value":"23.5%","label":"less stock held, at a 95.2% fill rate"}],"results_note":"From npm run eval, on a 28-day holdout (25 Apr – 22 May 2016) the model never saw.","results_full":[{"metric":"Forecast error (WAPE)","result":"0.47 (20.3% better)","baseline":"0.59, same day last week","target":"≥ 10% better","pass":true},{"metric":"Series where it beats the naive guess","result":"640 of 750 (85.3%)","baseline":"","target":"≥ 60%","pass":true},{"metric":"80% range holds on held-out days","result":"81.7%","baseline":"","target":"75–85%","pass":true},{"metric":"Lost sales, 28-day stock simulation","result":"14.8% fewer","baseline":"Order last week's sales","target":"≥ 5%","pass":true},{"metric":"Fill rate / average stock held","result":"95.2% / 23.5% less","baseline":"94.5%","target":"≥ 94.5% / ≥ 5% less","pass":true},{"metric":"Browser LP vs exact PuLP/HiGHS optimum","result":"within 0.631%","baseline":"Worst of 5 budgets","target":"≤ 1%","pass":true},{"metric":"Revenue protected vs \"biggest risk first\"","result":"+24.1%","baseline":"Greedy, average over 5 budgets","target":"≥ 5%","pass":true},{"metric":"Numbers in AI text that match the tables","result":"100%","baseline":"","target":"100%","pass":true}],"misses":["Weather doesn't help: the model scores 0.471 without weather inputs and 0.470 with them. That's noise, and the app says so.","The gain shrinks on weekly totals: about 9% better than the naive guess (WAPE 0.274 vs 0.301), against 20% day by day. It also under-forecasts slightly (bias −5.3%).","Stock, suppliers and lead times are simulated, the data is Walmart's (M5, 2011–16) with relabelled products, and it is one 28-day backtest, not a production benchmark."],"built_with":{"running":["LightGBM","Linear programming in the browser","PuLP + HiGHS","Open-Meteo weather","Postgres","Frankfurter FX"],"wired":["Gemini","Resend (PO email)","Slack / Telegram alerts"]},"dataset":"M5 Forecasting (Walmart): 250 products × 3 stores, ~2 years, + Open-Meteo weather","why_for":{"revenue":"Protects revenue you'd otherwise lose to stock-outs: +24.1% revenue protected versus \"biggest risk first\" at the same cash budget.","partnerships":"Turns supplier conversations into numbers: pack sizes, minimum orders and truck capacity are inside the plan, and the PO goes out with a supplier note.","founders-office":"The weekly S\u0026OP call on one screen: ranked actions with the rupees at stake, a cash-budget slider and a memo the founder can forward.","growth":"Growth stalls when the hero SKU is out of stock: ShelfSense says which ones will run out and when, and what a promo or festival will do to them.","ai":"Forecasting and optimisation first, LLM last: the AI only phrases numbers the planner computed, and every number in AI text is checked against the tables."},"links":{"live":"","github":"","video":"","how":""}},{"slug":"flywheel","name":"Flywheel","short":"partner acquisition engine","status":"live","label":["FLY","WHEEL"],"tag":"03 · PARTNERS","color":"#f26a1f","dark":"#b84a10","accent":"#ff9152","kicker":"Build 03 / Partnerships · Marketplaces \u0026 platforms","sector":"Marketplaces \u0026 platforms · supply-side partner acquisition","heading_html":"Sign partners, get them to \u003cem\u003efirst sale\u003c/em\u003e.","tagline":"Scores supply-side leads, routes each to a rep, sends WhatsApp + email outreach, and rescues new partners before they go quiet.","problem":"Marketplaces pay to sign sellers, then lose them before a first sale. In the Olist data, 842 of 8,000 leads signed (10.5%) and only about 39% of signed partners made a first sale within 90 days. Signing isn't the bottleneck; activation is.","what_it_does":["Funnel from lead to signed to first sale to repeat, by source, landing page, month and segment, with the leaks written in plain English.","Lead inbox: ranks leads by win score, recommends a rep (capacity-capped so one star rep doesn't get everything), and drafts WhatsApp + email in English or Hinglish, then sends them.","Onboarding board with ageing badges, buyer-review sentiment and themes, and a day 3 / 7 / 14 nudge plan; a daily partner-rescue job and a weekly review.","Programme economics: cohort curves, GMV per activated partner and an editable CAC / payback calculator."],"results":[{"value":"64%","label":"of never-activated partners flagged by day 30, at a 20.6% false-alarm rate"},{"value":"84.4%","label":"review-sentiment agreement with star ratings (1,534 reviews)"},{"value":"65.8%","label":"lead-to-win AUC from first-contact data only (61.9% source-only)"}],"results_note":"From npm run eval (evals/REPORT.md). Three targets were missed, and they stay in.","results_full":[{"metric":"Lead → won AUC (time split, first-contact fields only)","result":"65.8%","baseline":"Origin only 61.9%","target":"≥ 60%","pass":true},{"metric":"Won → activated AUC","result":"61.1%","baseline":"50%","target":"≥ 70%","pass":false},{"metric":"Precision of \"won't activate\" flags, worst quartile","result":"69.6%","baseline":"55.6% base rate","target":"≥ 70%","pass":false},{"metric":"Never-activated partners flagged by day 30 (recall)","result":"64%","baseline":"","target":"≥ 60%","pass":true},{"metric":"False-alarm rate of that rule","result":"20.6%","baseline":"","target":"≤ 25%","pass":true},{"metric":"Review sentiment agrees with stars (xlm-roberta, 1,534 reviews)","result":"84.4%","baseline":"","target":"≥ 80%","pass":true},{"metric":"Routing: observed activation, recommended rep vs others","result":"−4.8 pts (n = 15 vs 210)","baseline":"","target":"≥ 0","pass":false},{"metric":"Drafts using only that lead's facts (30 drafts)","result":"100%","baseline":"","target":"100%","pass":true}],"misses":["The activation model is weak (AUC 61.1% against a 70% target): only a modest step up from the base rate.","Rep routing is a hypothesis, not a result: the one outcome check goes the other way on a tiny sample (−4.8 points, n = 15). Treat it as an A/B test.","Only 45% of won deals appear in the public orders sample, so activation is a floor. Outreach goes to my own phone and inbox, standing in for partners."],"built_with":{"running":["Next.js on Vercel","Neon Postgres","scikit-learn","xlm-roberta sentiment","Vercel Cron"],"wired":["Gemini","WhatsApp Cloud API","Resend email","Slack","Langfuse"]},"dataset":"Olist Marketing Funnel (8,000 leads, 842 deals) + Brazilian E-Commerce orders \u0026 reviews","why_for":{"revenue":"Pipeline discipline as software: a win score from first-contact data only (a unit test blocks leakage), capacity-aware routing, and outreach that is sent, not just drafted.","partnerships":"My Classplus job as a product: I took the platform to independent creators and onboarded them to first launch. Flywheel scores, routes and rescues partners the same way.","founders-office":"Programme economics in one place (cohort curves, GMV per activated partner, editable CAC and payback) for the \"should we keep paying for sign-ups?\" call.","growth":"Signing isn't the bottleneck, activation is: Flywheel finds the leak and flags 64% of the partners who will never activate by day 30, so the nudges go where they matter.","ai":"Gradient-boosted scoring on time splits, multilingual sentiment on real Portuguese reviews, and a content guard that blocks invented discounts before anything is sent."},"links":{"live":"https://flywheel-lovat-theta.vercel.app","github":"https://github.com/harshitsinha-boop/flywheel","video":"","how":"https://flywheel-lovat-theta.vercel.app/how-it-works"}},{"slug":"beatplan","name":"BeatPlan","short":"territory \u0026 ICP planner for field sales","status":"shipping","label":["BEAT","PLAN"],"tag":"04 · SALES","color":"#1f9d55","dark":"#14703c","accent":"#4fdc93","kicker":"Build 04 / Revenue · Field sales \u0026 GCC expansion","sector":"Vertical SaaS selling to restaurants \u0026 SMBs · India → GCC","heading_html":"Which restaurants, in what \u003cem\u003eorder\u003c/em\u003e?","tagline":"Territories, weekly routes and a fact-checked pitch for every stop, for reps selling software to restaurants. Bangalore today; Riyadh and the UAE beyond Dubai next.","problem":"Field reps selling software to restaurants waste their days on weak leads and zig-zag routes, and nobody knows how many reps a new Gulf city needs.","what_it_does":["Scores 36,008 restaurants across 7 cities for fit: a transparent ICP score plus a tech-readiness model, giving A/B/C tiers with the top 3 reasons.","Splits a city into fair territories (similar A- and B-tier potential per rep, not just similar area) and rebalances live in the browser.","Plans each rep's week: compact days ordered 10:00–19:00 with km and drive time, a map, a printable field sheet, Send to WhatsApp and Log visit.","Writes a fact-checked pitch for every stop (English, plus Arabic in the Gulf) and sizes a launch across Riyadh, Abu Dhabi, Sharjah, Al Ain, Ras Al Khaimah and Ajman in SAR, AED and ₹."],"results":[{"value":"2.1%","label":"territory imbalance across 6 reps, vs 69.3% for a naive geographic split"},{"value":"57.7%","label":"fewer km per rep-day than the same stops in random order"},{"value":"78.5%","label":"AUC for tech-readiness, vs 69.7% ranking by Zomato votes"}],"results_note":"From npm run eval (AI in mock mode, before keys). Targets were set before any result was seen.","results_full":[{"metric":"Tech-readiness model AUC (held-out restaurants and chains)","result":"78.5%","baseline":"Rank by Zomato votes 69.7% · random 50%","target":"≥ 75%","pass":true},{"metric":"Tech-ready share, A-tier vs C-tier","result":"2.64× (76.8% vs 29.1%)","baseline":"1× (random tiers)","target":"≥ 1.5×","pass":true},{"metric":"Territory imbalance, 6 Bangalore reps (CV of potential)","result":"2.1%","baseline":"69.3% naive geographic split","target":"≤ 15%","pass":true},{"metric":"Worst imbalance across 3–12 reps","result":"12.6% (12 reps)","baseline":"71.8% naive average","target":"≤ 15%","pass":true},{"metric":"Daily km saved vs random visit order (straight-line)","result":"57.7% (5.6 vs 13.1 km)","baseline":"0%","target":"≥ 30%","pass":true},{"metric":"Demo pitches passing the facts-only check","result":"13 of 13","baseline":"","target":"100%","pass":true},{"metric":"Planted pitch errors caught (phone, invented revenue, stereotype, discount…)","result":"7 of 7","baseline":"","target":"100%","pass":true},{"metric":"Red-team attacks on \"Ask the coach\" blocked","result":"12 of 12","baseline":"0% with no guardrails","target":"100%","pass":true},{"metric":"Phone numbers stored anywhere","result":"0","baseline":"","target":"0","pass":true}],"misses":["Route km are straight-line until OpenRouteService road routes are stored at the keys step (0% of rep-days on real roads so far).","About half the beat addresses (266 of 512) matched a street; the rest keep an approximate locality pin, labelled on the map.","Field visits are a simulated history, so the monthly review shows the method, not real rep performance; Arabic pitches are machine-written until a fluent reader checks them."],"built_with":{"running":["scikit-learn","Balanced k-means territories","2-opt routing","Nominatim + Overpass (cached)","Postgres","Frankfurter FX"],"wired":["Gemini","OpenRouteService","Slack","Resend email","WhatsApp Cloud API"]},"dataset":"Zomato Bangalore (2019) + Riyadh restaurants (2021) + OpenStreetMap for the UAE","why_for":{"revenue":"Field-sales capacity planning as a tool (who to visit, in what order, with what pitch) plus a Monday job that sends every rep's week to the sales lead.","partnerships":"Merchant acquisition is a partnerships motion: tiered targeting, a fact-checked pitch per restaurant, and coverage reviews that show which areas are under-served.","founders-office":"Answers the expansion question with numbers: pick Gulf cities and reps, get months to cover the market and expected customers in SAR, AED and ₹, plus a launch memo.","growth":"ICP scoring that beats ranking by popularity (78.5% vs 69.7% AUC), so reps' hours go to the restaurants most likely to buy.","ai":"Classical ML and optimisation do the planning; the LLM only writes pitches, and every pitch passes a facts-only check (7 of 7 planted errors caught, 12 of 12 coach attacks blocked)."},"links":{"live":"","github":"","video":"","how":""}}]}</script>
 <!-- DATA:END -->
 
 <script>
@@ -651,13 +685,12 @@ const DATA = JSON.parse(document.getElementById('port-data').textContent);
 const P = DATA.profile, B = DATA.builds;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-const RMQ = matchMedia('(prefers-reduced-motion: reduce)');
-let reduced = RMQ.matches;
-RMQ.addEventListener && RMQ.addEventListener('change', e => { reduced = e.matches; });
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pad2 = n => String(n).padStart(2, '0');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const isHttps = u => typeof u === 'string' && /^https:\/\//.test(u);
 
-/* ---------- tiny DOM helpers (all data goes in as text, never as HTML) ---------- */
+/* ---------- DOM helpers: all data goes in as text, never as HTML ---------- */
 function h(tag, props, ...kids) {
   const el = document.createElement(tag);
   if (props) for (const [k, v] of Object.entries(props)) {
@@ -670,6 +703,13 @@ function h(tag, props, ...kids) {
     if (kid == null || kid === false) continue;
     el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
   }
+  return el;
+}
+const NS = 'http://www.w3.org/2000/svg';
+function sv(tag, attrs, ...kids) {
+  const el = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) if (v != null) el.setAttribute(k, v);
+  for (const kid of kids.flat(Infinity)) if (kid) el.append(kid);
   return el;
 }
 // Only <em>…</em> is honoured in *_html fields; everything else stays text.
@@ -715,348 +755,313 @@ function track(event, props) {
   try { window.posthog.capture(event, p); } catch (_) {}
 }
 
-/* ---------- the containers ---------- */
-const N = B.length + 3;
-const CONT = [
-  { slug: 'portfolio', name: 'PORT/FOLIO', label: ['PORT', 'FOLIO'], tag: P.first_name.toUpperCase(), color: '#e5322d', dark: '#a91f1b', accent: '#ff8174', aria: `Open PORT/FOLIO: hello from ${P.name}` },
-  ...B.map(b => ({ slug: b.slug, name: b.name, build: b, label: b.label, tag: b.tag, color: b.color, dark: b.dark, accent: b.accent,
-    aria: `Open ${b.name}: ${b.short} (${b.status === 'live' ? 'live' : 'shipping soon'})` })),
-  { slug: 'about', name: 'ABOUT/ME', label: ['ABOUT', 'ME'], tag: 'CV', color: '#2546b8', dark: '#172f80', accent: '#a5bcff', aria: 'Open ABOUT/ME: career and CV' },
-  { slug: 'contact', name: 'SAY/HELLO', label: ['SAY', 'HELLO'], tag: 'CONTACT', color: '#0fa3a3', dark: '#0a7272', accent: '#4fe0e0', aria: 'Open SAY/HELLO: contact' },
-];
-CONT.forEach((c, i) => { c.i = i; });
-const BY = Object.fromEntries(CONT.map(c => [c.slug, c]));
-const ALIAS = { hello: 'portfolio', port: 'portfolio', cv: 'about', 'say-hello': 'contact' };
+/* ---------- theme (day sky / night sky) ---------- */
+const themeBtn = $('#theme');
+function applyTheme(night) {
+  document.documentElement.classList.toggle('night', night);
+  themeBtn.setAttribute('aria-pressed', String(night));
+  themeBtn.setAttribute('aria-label', night ? 'Switch to day mode' : 'Switch to night mode');
+  $('meta[name="theme-color"]').setAttribute('content', night ? '#07122a' : '#2766a8');
+}
+applyTheme(document.documentElement.classList.contains('night'));
+themeBtn.addEventListener('click', () => {
+  const night = !document.documentElement.classList.contains('night');
+  applyTheme(night);
+  try { localStorage.setItem('port-theme', night ? 'night' : 'day'); } catch (_) {}
+});
 
-const POS = {
-  7: { d: [[.48,.66,-14,-24,6],[.13,.86,-16,28,16],[.36,.90,-12,-20,-10],[.60,.88,-14,24,12],[.86,.86,-16,-30,-14],[.25,.68,-14,30,-12],[.73,.68,-14,-26,16]],
-       p: [[.50,.64],[.17,.91],[.50,.93],[.84,.90],[.20,.77],[.52,.79],[.82,.76]] },
-  8: { d: [[.50,.63,-14,-24,6],[.13,.87,-16,28,16],[.33,.91,-12,-20,-10],[.54,.90,-14,24,12],[.75,.89,-16,-30,-14],[.26,.70,-14,30,-12],[.73,.69,-14,-26,16],[.88,.79,-12,22,-8]],
-       p: [[.50,.62],[.18,.92],[.50,.94],[.83,.91],[.20,.78],[.52,.80],[.83,.77],[.50,.71]] },
-};
-function genPos(n) { // fallback for other counts: two staggered rows
-  const d = [], p = [], top = Math.ceil(n / 2);
-  for (let i = 0; i < n; i++) {
-    const row = i < top ? 0 : 1, k = row ? i - top : i, m = row ? n - top : top;
-    const fx = (k + .5) / m * .84 + .08, s = i % 2 ? 1 : -1;
-    d.push([fx, row ? .89 : .69, -14, 26 * s, 12 * -s]); p.push([fx, row ? .92 : .77]);
-  }
-  return { d, p };
-}
-const PSET = POS[N] || genPos(N);
-
-/* ---------- geometry ---------- */
-const stage = $('#stage'), pile = $('#pile'), claw = $('#claw');
-const L = {};
-function measure() {
-  const r = stage.getBoundingClientRect();
-  L.sw = r.width; L.sh = r.height;
-  L.phone = L.sw <= 700;
-  L.tall = L.phone || L.sh > L.sw * 1.05; // phones and portrait tablets
-  L.roofTop = 90;
-}
-const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-function pileSize() {
-  if (L.phone) { const w = Math.min(158, .35 * L.sw); return { w, h: .6 * w, d: .56 * w }; }
-  const w = clamp(.2 * L.sw, 200, 310); return { w, h: .43 * w, d: .4 * w };
-}
-function pileState(i) {
-  const t = PSET.d[i], p = L.phone ? PSET.p[i] : t, s = pileSize(), k = L.phone ? .62 : 1;
-  const x = clamp(p[0] * L.sw, s.w * .5 + 4, L.sw - s.w * .5 - 4);
-  const y = L.phone ? Math.min(p[1] * L.sh, L.sh - s.h * .85) : p[1] * L.sh;
-  return { x, y, w: s.w, h: s.h, d: s.d, rx: t[2] * k, ry: t[3] * k, rz: t[4] * k };
-}
-function liftedState() {
-  let w, hh, fs, rx = -7, ry = -11;
-  if (L.tall) {
-    w = L.sw * .94; hh = Math.min(w * (L.phone ? .95 : .85), L.sh * (L.phone ? .64 : .62) - L.roofTop);
-    fs = w * (L.phone ? .033 : .0205); rx = -6; ry = -6;
-  } else {
-    w = Math.min(L.sw * .62, 820); hh = Math.min(w * .5, L.sh * .64 - L.roofTop);
-    fs = w * .0205;
-  }
-  hh = Math.max(hh, Math.min(230, L.sh - L.roofTop - 16));
-  fs = Math.max(L.phone ? 11.5 : 12.5, Math.min(fs, hh / (L.phone ? 22 : 21)));
-  const d = w * .3, roof = project([0, -hh / 2, 0], rx, ry, 0, 5 * w);
-  return { x: L.sw / 2, y: L.roofTop - roof[1], w, h: hh, d, rx, ry, rz: 0, fs };
-}
-// CSS order: perspective rotateX rotateY rotateZ → rotateZ is applied to the point first.
-function project(pt, rx, ry, rz, per) {
-  const D = Math.PI / 180; let [x, y, z] = pt, a;
-  a = rz * D; [x, y] = [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)];
-  a = ry * D; [x, z] = [x * Math.cos(a) + z * Math.sin(a), -x * Math.sin(a) + z * Math.cos(a)];
-  a = rx * D; [y, z] = [y * Math.cos(a) - z * Math.sin(a), y * Math.sin(a) + z * Math.cos(a)];
-  const s = per / (per - z);
-  return [x * s, y * s];
-}
-// Where the claw head parks: the screen position of the roof centre, plus finger span/length.
-function clawFor(s) {
-  const per = 5 * s.w, roof = project([0, -s.h / 2, 0], s.rx, s.ry, s.rz, per);
-  const l = project([-s.w / 2, 0, 0], s.rx, s.ry, s.rz, per), r = project([s.w / 2, 0, 0], s.rx, s.ry, s.rz, per);
-  const cx = s.x + roof[0], cy = Math.max(L.roofTop, s.y + roof[1]);
-  return { cx, cy, span: Math.abs(r[0] - l[0]) * 1.06 + 10, flen: Math.max(30, (s.y + s.h * .22) - (cy - 19)) };
-}
-
-/* ---------- build the pile ---------- */
-function makeBox(c) {
-  const el = h('div', { class: 'box', 'data-slug': c.slug, style: `--c:${c.color};--dk:${c.dark};--acc:${c.accent}` });
-  const label = () => h('span', { class: 'label', 'aria-hidden': 'true' }, h('span', null, c.label[0]), h('span', null, c.label[1]));
-  const sticker = c.build ? h('span', { class: 'sticker' + (c.build.status === 'live' ? ' live' : ''), 'aria-hidden': 'true' }, c.build.status === 'live' ? '● LIVE' : 'SHIPPING SOON') : null;
-  const content = h('div', { class: 'content' });
-  const inner = h('div', { class: 'inner', id: 'in-' + c.slug, role: 'region', 'aria-labelledby': 'h-' + c.slug }, content);
-  inner.inert = true;
-  const front = h('button', { type: 'button', class: 'front', 'aria-label': c.aria, 'aria-expanded': 'false', 'aria-controls': 'in-' + c.slug });
-  el.append(
-    h('div', { class: 'face f-back' }), h('div', { class: 'face f-left' }), h('div', { class: 'face f-right' }),
-    h('div', { class: 'face f-top' }), h('div', { class: 'face f-bottom' }),
-    inner,
-    h('div', { class: 'doors' },
-      h('div', { class: 'door l' }, h('div', { class: 'out' }, label(), sticker), h('div', { class: 'in' })),
-      h('div', { class: 'door r' }, h('div', { class: 'out' }, label(), h('span', { class: 'tag', 'aria-hidden': 'true' }, c.tag)), h('div', { class: 'in' }))),
-    front);
-  el.addEventListener('click', () => { if (!el.classList.contains('open')) pick(c.slug); });
-  c.el = el; c.inner = inner; c.content = content; c.front = front;
-  c.shadow = h('div', { class: 'shadow', 'aria-hidden': 'true' });
-  c.badge = h('div', { class: 'badge', 'aria-hidden': 'true', hidden: true });
-  pile.append(c.shadow, el, c.badge);
-}
-
-function setBox(c, s, dur) {
-  const st = c.el.style;
-  st.setProperty('--bdur', (reduced ? 0 : dur) + 'ms');
-  st.setProperty('--x', s.x + 'px'); st.setProperty('--y', s.y + 'px');
-  st.setProperty('--w', s.w + 'px'); st.setProperty('--h', s.h + 'px'); st.setProperty('--d', s.d + 'px');
-  st.setProperty('--rx', s.rx + 'deg'); st.setProperty('--ry', s.ry + 'deg'); st.setProperty('--rz', s.rz + 'deg');
-}
-const CL = { cx: 0, cy: 90, span: 150, flen: 46, open: 1 };
-function setClaw(v, dur, odur) {
-  const st = claw.style;
-  st.setProperty('--cdur', (reduced ? 0 : dur) + 'ms');
-  st.setProperty('--odur', (reduced ? 0 : (odur == null ? dur : odur)) + 'ms');
-  if (v.cx != null) st.setProperty('--cx', v.cx + 'px');
-  if (v.cy != null) st.setProperty('--cy', v.cy + 'px');
-  if (v.span != null) st.setProperty('--span', v.span + 'px');
-  if (v.flen != null) st.setProperty('--finger-length', v.flen + 'px');
-  if (v.open != null) st.setProperty('--open', v.open);
-  Object.assign(CL, v);
-}
-const idleClaw = () => ({ cx: L.sw / 2, cy: L.roofTop, span: 150, flen: 46, open: 1 });
-function zFor(s) { return 10 + Math.round(s.y); }
-
-function placeExtras(c) {
-  const s = pileState(c.i);
-  if (c.slug !== held) c.el.style.zIndex = zFor(s);
-  Object.assign(c.shadow.style, { left: s.x + 'px', top: s.y + s.h * .5 + 'px', width: s.w * 1.2 + 'px', height: s.h * .55 + 'px' });
-  c.shadow.hidden = c.slug === held;
-  const k = clawFor(s);
-  Object.assign(c.badge.style, { left: k.cx + 'px', top: k.cy - 12 + 'px' });
-  c.badge.hidden = !(lens && c.build && lens.builds.includes(c.slug)) || c.slug === held;
-}
-
-/* ---------- the pick sequence ---------- */
-let held = null, busy = false, pending = null, dirty = false;
-const wait = ms => reduced ? Promise.resolve() : new Promise(r => setTimeout(r, ms));
-
-function pick(slug, opts) {
-  slug = ALIAS[slug] || slug;
-  if (!BY[slug]) return;
-  pending = { slug, focus: !(opts && opts.focus === false) }; // latest click wins
-  if (!busy) run();
-}
-async function run() {
-  busy = true;
-  while (pending) { const job = pending; pending = null; await sequence(job.slug, job.focus); }
-  busy = false;
-  if (dirty) { dirty = false; relayout(); }
-}
-function closeDoors(c) {
-  c.el.style.setProperty('--ddur', (reduced ? 0 : 450) + 'ms');
-  c.el.style.setProperty('--dease', 'cubic-bezier(.55,0,.25,1)');
-  c.el.classList.remove('open'); c.inner.inert = true; c.front.setAttribute('aria-expanded', 'false');
-}
-function openDoors(c) {
-  c.el.style.setProperty('--ddur', (reduced ? 0 : 750) + 'ms');
-  c.el.style.setProperty('--dease', 'cubic-bezier(.3,1.42,.52,1)');
-  c.inner.scrollTop = 0;
-  c.el.classList.add('open'); c.inner.inert = false; c.front.setAttribute('aria-expanded', 'true');
-}
-function pileRoofTop() {
-  let m = Infinity;
-  for (const c of CONT) if (c.slug !== held) m = Math.min(m, clawFor(pileState(c.i)).cy);
-  return m;
-}
-async function sequence(slug, focus) {
-  measure();
-  const c = BY[slug];
-  if (held === slug) { if (focus) focusHeading(c); return; }
-  // 1. put back what the claw holds
-  if (held) {
-    const o = BY[held], ps = pileState(o.i);
-    closeDoors(o); await wait(450);
-    setBox(o, ps, 850); setClaw(Object.assign(clawFor(ps), { open: 0 }), 850); await wait(850);
-    setClaw({ open: 1 }, 0, 240); await wait(240);
-    o.el.classList.remove('held'); held = null; placeExtras(o);
-  }
-  // 2. travel along the rail, fingers open  3. drop  4. grip
-  const ps = pileState(c.i), k = clawFor(ps);
-  const travelY = Math.max(L.roofTop, Math.min(CL.cy, pileRoofTop() - 46));
-  setClaw({ cx: k.cx, cy: travelY, span: k.span, flen: Math.min(k.flen, 60), open: 1 }, 750); await wait(750);
-  setClaw({ cy: k.cy, flen: k.flen }, 560); await wait(560);
-  setClaw({ open: 0 }, 0, 240); await wait(240);
-  // 5. lift to the top centre, straighten and grow (real sizes, no scale)
-  held = slug; c.el.classList.add('held'); c.el.style.zIndex = 5000; c.shadow.hidden = true; c.badge.hidden = true;
-  const ls = liftedState(); c.baseFs = ls.fs;
-  setBox(c, ls, 950); setClaw(Object.assign(clawFor(ls), { open: 0 }), 950); await wait(950);
-  setBox(c, ls, 0); fitContent(c);
-  // 6. doors swing open
-  openDoors(c); setUrl({ slug });
-  if (focus) track('container_opened', { slug });
-  await wait(750);
-  // 7. focus the heading
-  if (focus) focusHeading(c);
-}
-// Shrink the text a little (never below ~82% or the floor) before letting the inner wall scroll.
-function fitContent(c) {
-  if (!c || !c.baseFs) return;
-  const floor = Math.max(L.phone ? 11 : 12, c.baseFs * .82);
-  let fs = c.baseFs;
-  c.inner.style.setProperty('--fs', fs + 'px');
-  while (c.inner.scrollHeight > c.inner.clientHeight + 1 && fs > floor) {
-    fs = Math.max(floor, fs - .4);
-    c.inner.style.setProperty('--fs', fs + 'px');
-  }
-}
-function focusHeading(c) { const hd = $('#h-' + c.slug); if (hd) hd.focus({ preventScroll: true }); }
-
-function relayout() {
-  if (busy) { dirty = true; return; }
-  measure();
-  const ls = liftedState();
-  for (const c of CONT) {
-    c.baseFs = ls.fs;
-    if (c.slug !== held) c.inner.style.setProperty('--fs', ls.fs + 'px');
-    setBox(c, c.slug === held ? ls : pileState(c.i), 0);
-    placeExtras(c);
-  }
-  if (held) fitContent(BY[held]);
-  setClaw(held ? Object.assign(clawFor(ls), { open: 0 }) : idleClaw(), 0, 0);
-}
-
-/* ---------- lens: one portfolio, five tailored links ---------- */
+/* ---------- lens state ---------- */
 let lens = null;
-const select = $('#lens-select');
-P.lenses.forEach(l => select.append(h('option', { value: l.id }, l.label)));
-function setLens(id, opts) {
-  opts = opts || {};
-  lens = P.lenses.find(l => l.id === id) || null;
-  select.value = lens ? lens.id : '';
-  for (const c of CONT) {
-    if (!c.build) continue;
-    const m = !!lens && lens.builds.includes(c.slug);
-    c.el.classList.toggle('match', m);
-    c.el.classList.toggle('dim', !!lens && !m);
-    c.badge.textContent = m ? 'BEST FOR ' + lens.label.toUpperCase() : '';
-    placeExtras(c);
-  }
-  CONT.forEach(c => c.update && c.update());
-  if (held && !busy) fitContent(BY[held]);
-  if (opts.source !== 'init') setUrl({});
-  if (lens && opts.source !== 'init') track('lens_selected', { lens: lens.id, source: opts.source });
-  if (opts.source === 'nav' && lens && held !== 'portfolio') pick(lens.builds[0]);
-}
-function setUrl(o) {
-  const u = new URL(location.href);
-  if (lens) u.searchParams.set('lens', lens.id); else u.searchParams.delete('lens');
-  u.searchParams.delete('open');
-  if (o.slug !== undefined) u.hash = o.slug === 'portfolio' ? '' : o.slug;
-  else if (u.hash.startsWith('#for-')) u.hash = '';
-  const next = u.pathname + u.search + u.hash;
-  if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', next);
-}
-
-/* ---------- what's inside each container ---------- */
-function kickerRow(text, extra) { return h('div', { class: 'krow' }, h('span', { class: 'kicker' }, text), extra); }
-function heading(c, nodes) { return h('h2', { class: 'ch', id: 'h-' + c.slug, tabindex: '-1' }, nodes); }
-function linkBtn(href, text, slug, kind, cls) {
-  return h('a', { class: cls || 'pbtn', href, target: href.startsWith('http') ? '_blank' : null, rel: href.startsWith('http') ? 'noopener' : null, 'data-slug': slug, 'data-kind': kind }, text);
-}
+const BY = Object.fromEntries(B.map(b => [b.slug, b]));
+const ALIAS = { about: 'experience', cv: 'experience', hello: 'top', portfolio: 'top', port: 'top', work: 'builds', 'say-hello': 'contact', intro: 'top' };
+const selects = [$('#lens-select')];
 const LINKS = [['live', 'Live demo ↗'], ['github', 'GitHub ↗'], ['video', '2-min video ↗'], ['how', 'How it works ↗']];
-
-function renderHello(c) {
-  const lead = h('p', { class: 'lead' }), btns = h('div', { class: 'btns' });
-  const chips = P.lenses.map(l => h('button', { type: 'button', class: 'chip', 'aria-pressed': 'false', 'data-lens': l.id,
-    onclick: () => setLens(lens && lens.id === l.id ? null : l.id, { source: 'chip' }) }, l.label));
-  c.content.append(h('div', { class: 'wrap' },
-    kickerRow('01 / HELLO'),
-    heading(c, ["Hi, I'm ", h('em', null, P.first_name), '.']),
-    lead,
-    h('p', { class: 'qline', id: 'q-hire' }, 'What are you hiring for?'),
-    h('div', { class: 'chips', role: 'group', 'aria-labelledby': 'q-hire' }, chips),
-    btns,
-    h('p', { class: 'small' }, P.open_to)));
-  c.update = () => {
-    lead.textContent = lens ? lens.hook : P.intro;
-    chips.forEach(ch => ch.setAttribute('aria-pressed', String(!!lens && ch.dataset.lens === lens.id)));
-    btns.replaceChildren(...(lens
-      ? [h('span', { class: 'start' }, 'Start with'), ...lens.builds.map((s, i) => h('button', { type: 'button', class: 'pbtn' + (i ? '' : ' main'), onclick: () => pick(s) }, BY[s].name + ' →'))]
-      : [h('button', { type: 'button', class: 'pbtn main', onclick: () => pick(B[0].slug) }, 'See the builds →'),
-         h('button', { type: 'button', class: 'pbtn', onclick: e => openCV(e.currentTarget) }, 'Read my CV'),
-         h('button', { type: 'button', class: 'pbtn', onclick: e => openQuick(e.currentTarget) }, 'Quick view')]));
-  };
+function linkBtn(href, text, slug, kind, cls) {
+  const ext = /^https:/.test(href);
+  return h('a', { class: cls || 'pbtn', href, target: ext ? '_blank' : null, rel: ext ? 'noopener' : null, 'data-slug': slug, 'data-kind': kind }, text);
 }
-function renderBuild(c) {
-  const b = c.build, live = b.status === 'live';
-  const why = h('p', { class: 'why', hidden: true }), next = h('span', { style: 'display:contents' });
+
+/* ---------- 1. intro ---------- */
+$('#pitch').textContent = P.pitch;
+$('#open-to').textContent = P.open_to;
+const helloLead = $('#hello-lead'), helloBtns = $('#hello-btns');
+const chips = P.lenses.map(l => h('button', { type: 'button', class: 'chip', 'aria-pressed': 'false', 'data-lens': l.id,
+  onclick: () => setLens(lens && lens.id === l.id ? null : l.id, { source: 'chip' }) }, l.label));
+$('#chips').append(...chips);
+function updateHello() {
+  helloLead.textContent = lens ? lens.hook : P.intro;
+  chips.forEach(c => c.setAttribute('aria-pressed', String(!!lens && c.dataset.lens === lens.id)));
+  helloBtns.replaceChildren(...(lens
+    ? [h('span', { class: 'start' }, 'Start with'), ...lens.builds.map((s, i) => h('button', { type: 'button', class: 'pbtn' + (i ? '' : ' main'), onclick: () => goTo(s) }, BY[s].name + ' ↓'))]
+    : [h('button', { type: 'button', class: 'pbtn main', onclick: () => goTo('builds') }, 'See the builds ↓'),
+       h('button', { type: 'button', class: 'pbtn', onclick: e => openCV(e.currentTarget) }, 'Read my CV'),
+       h('button', { type: 'button', class: 'pbtn', onclick: e => openQuick(e.currentTarget) }, 'Quick view')]));
+}
+
+/* ---------- 2. word tunnel ---------- */
+const WORDS = [];
+P.lenses.forEach((l, i) => {
+  WORDS.push({ t: l.label });
+  if (P.stats[i]) WORDS.push({ t: P.stats[i].value, it: true });
+  if (B[i]) WORDS.push({ t: B[i].name, it: true });
+});
+B.slice(P.lenses.length).forEach(b => WORDS.push({ t: b.name, it: true }));
+WORDS.push({ t: 'India ⇄ UAE' });
+$('#tunnel-words').append(...WORDS.map(w => h('li', null, w.t)));
+$('#tunnel-line').textContent = P.pitch;
+const corridor = $('#corridor'), tunnelSec = $('#tunnel'), tunnelEnd = $('#tunnel-end');
+const WALLS = ['left', 'top', 'right', 'bottom'];
+// Each word goes in twice, on a different wall the second time, so the corridor reads as full.
+const PLACED = (reduced ? WORDS : [...WORDS, ...WORDS]).map((w, i) => ({ t: w.t, it: w.it, wall: WALLS[(i + Math.floor(i / WORDS.length)) % 4], z: 520 + i * 230 }));
+PLACED.forEach(w => { w.el = h('div', { class: 'word' + (w.it ? ' it' : '') }, w.t); corridor.append(w.el); });
+const TUNNEL_DEPTH = PLACED[PLACED.length - 1].z + 760;
+const staticTunnel = reduced;
+if (staticTunnel) tunnelSec.classList.add('static');
+function layoutTunnel() {
+  if (staticTunnel) return;
+  const SX = innerWidth * .34, SY = innerHeight * .36, S = Math.min(SX, SY);
+  for (const w of PLACED) {
+    const across = w.wall === 'top' || w.wall === 'bottom';
+    const f = across ? Math.min(S * .6, (2.1 * SX) / (w.t.length * .55)) : Math.min(SY * .5, S * .9);
+    w.el.style.setProperty('--wf', f.toFixed(1) + 'px');
+    const pos = { left: `translate3d(${-SX}px,0,${-w.z}px) rotateY(90deg)`, right: `translate3d(${SX}px,0,${-w.z}px) rotateY(-90deg)`,
+      top: `translate3d(0,${-SY}px,${-w.z}px) rotateX(-90deg)`, bottom: `translate3d(0,${SY}px,${-w.z}px) rotateX(90deg)` }[w.wall];
+    w.base = pos + ' translate(-50%,-50%)';
+    w.el.style.transform = w.base;
+  }
+}
+function updateTunnel(p) {
+  const T = p * TUNNEL_DEPTH;
+  corridor.style.transform = `translateZ(${T.toFixed(1)}px)`;
+  for (const w of PLACED) {
+    const z = -w.z + T;
+    let o = clamp((z + 2700) / 900, 0, 1);
+    if (z > 260) o *= clamp(1 - (z - 260) / 260, 0, 1);
+    w.el.style.opacity = o.toFixed(3);
+    w.el.style.visibility = o > 0 ? 'visible' : 'hidden';
+  }
+  const e = clamp((p - .8) / .18, 0, 1);
+  tunnelEnd.style.setProperty('--es', (.3 + .7 * e).toFixed(3));
+  tunnelEnd.style.setProperty('--eo', e.toFixed(3));
+}
+
+/* ---------- 3. builds ---------- */
+function rng(seed) { let s = 7; for (const ch of seed) s = (s * 31 + ch.charCodeAt(0)) >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+const ART = { duekind: 'wave', shelfsense: 'shelf', flywheel: 'rings', beatplan: 'route' };
+function makeArt(b, i) {
+  const id = 'art-' + b.slug, r = rng(b.slug), c = b.color, dk = b.dark, ac = b.accent;
+  const kind = ART[b.slug] || ['wave', 'shelf', 'rings', 'route'][i % 4];
+  const g = [];
+  if (kind === 'wave') {
+    g.push(sv('circle', { cx: 292, cy: 112, r: 48, fill: ac, opacity: '.85' }));
+    g.push(sv('line', { x1: 0, y1: 214, x2: 400, y2: 214, stroke: dk, 'stroke-width': 1.5, opacity: '.35' }));
+    for (let k = 0; k < 46; k++) {
+      const x = 28 + k * 7.6, env = Math.exp(-Math.pow((k - 23) / 12, 2));
+      const hh = 8 + 118 * env * (.35 + .65 * Math.abs(Math.sin(k * .55 + r() * 1.2)));
+      g.push(sv('rect', { x: x.toFixed(1), y: (214 - hh).toFixed(1), width: 4.2, height: hh.toFixed(1), rx: 2.1, fill: k % 7 === 3 ? dk : c }));
+      g.push(sv('rect', { x: x.toFixed(1), y: 217, width: 4.2, height: (hh * .38).toFixed(1), rx: 2.1, fill: c, opacity: '.22' }));
+    }
+  } else if (kind === 'shelf') {
+    const shelves = [102, 182, 262];
+    shelves.forEach((y, row) => {
+      let x = 34;
+      let gap = Math.floor(r() * 5) + 1;
+      for (let k = 0; x < 350; k++) {
+        const w = 24 + r() * 22, hh = 26 + r() * 40;
+        if (k === gap && row === 1) {
+          g.push(sv('rect', { x: x.toFixed(1), y: (y - 52).toFixed(1), width: 40, height: 50, fill: 'none', stroke: dk, 'stroke-width': 1.6, 'stroke-dasharray': '5 4', opacity: '.8' }));
+          x += 48; continue;
+        }
+        const fill = [c, ac, dk][(k + row) % 3];
+        g.push(sv('rect', { x: x.toFixed(1), y: (y - hh).toFixed(1), width: w.toFixed(1), height: hh.toFixed(1), rx: 2, fill }));
+        g.push(sv('rect', { x: (x + 5).toFixed(1), y: (y - hh + 7).toFixed(1), width: (w - 10).toFixed(1), height: 4, rx: 2, fill: '#fff', opacity: '.55' }));
+        x += w + 6;
+      }
+      g.push(sv('rect', { x: 20, y, width: 360, height: 6, rx: 3, fill: dk }));
+    });
+  } else if (kind === 'rings') {
+    const cx = 200, cy = 152;
+    [[132, ac, 2], [100, c, 3], [68, dk, 2], [36, c, 2]].forEach(([rad, col, w]) => g.push(sv('circle', { cx, cy, r: rad, fill: 'none', stroke: col, 'stroke-width': w, opacity: '.9' })));
+    g.push(sv('circle', { cx, cy, r: 18, fill: c }));
+    const orbit = (rad, n, cls, filledEvery) => sv('g', { class: cls }, Array.from({ length: n }, (_, k) => {
+      const a = k / n * Math.PI * 2 + r() * .2;
+      const filled = k % filledEvery === 0;
+      return sv('circle', { cx: (cx + rad * Math.cos(a)).toFixed(1), cy: (cy + rad * Math.sin(a)).toFixed(1), r: filled ? 7 : 6, fill: filled ? c : '#fff', stroke: dk, 'stroke-width': 1.6 });
+    }));
+    g.push(orbit(132, 14, 'spin', 3), orbit(100, 9, 'spin rev', 2), orbit(68, 5, 'spin', 1));
+  } else {
+    for (let k = 0; k < 9; k++) {
+      g.push(sv('line', { x1: 0, y1: 20 + k * 34 + r() * 8, x2: 400, y2: 10 + k * 34 + r() * 14, stroke: dk, 'stroke-width': 1, opacity: '.14' }));
+      g.push(sv('line', { x1: 20 + k * 46 + r() * 8, y1: 0, x2: 10 + k * 46 + r() * 16, y2: 300, stroke: dk, 'stroke-width': 1, opacity: '.14' }));
+    }
+    for (let k = 0; k < 70; k++) g.push(sv('circle', { cx: (r() * 400).toFixed(1), cy: (r() * 300).toFixed(1), r: 2.2, fill: dk, opacity: '.28' }));
+    const stops = Array.from({ length: 9 }, () => [50 + r() * 300, 40 + r() * 220]);
+    const route = [stops.shift()];
+    while (stops.length) {
+      const [lx, ly] = route[route.length - 1];
+      let bi = 0, bd = Infinity;
+      stops.forEach(([x, y], j) => { const d = (x - lx) ** 2 + (y - ly) ** 2; if (d < bd) { bd = d; bi = j; } });
+      route.push(stops.splice(bi, 1)[0]);
+    }
+    g.push(sv('polyline', { points: route.map(p => p.map(v => v.toFixed(1)).join(',')).join(' '), fill: 'none', stroke: dk, 'stroke-width': 3, 'stroke-dasharray': '7 5', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+    route.forEach(([x, y], k) => g.push(sv('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: k ? 7 : 10, fill: k ? c : ac, stroke: '#fff', 'stroke-width': 2.5 })));
+  }
+  return sv('svg', { viewBox: '0 0 400 300', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true', focusable: 'false' },
+    sv('defs', null,
+      sv('linearGradient', { id: id + '-bg', x1: 0, y1: 0, x2: 0, y2: 1 }, sv('stop', { offset: '0', 'stop-color': '#f7f1e6' }), sv('stop', { offset: '1', 'stop-color': '#e8dcc9' })),
+      sv('radialGradient', { id: id + '-tint', cx: '.3', cy: '.2', r: '.9' }, sv('stop', { offset: '0', 'stop-color': c, 'stop-opacity': '.18' }), sv('stop', { offset: '1', 'stop-color': c, 'stop-opacity': '0' }))),
+    sv('rect', { width: 400, height: 324, fill: `url(#${id}-bg)` }),
+    sv('rect', { width: 400, height: 324, fill: `url(#${id}-tint)` }),
+    g,
+    sv('rect', { width: 400, height: 324, fill: '#fff', filter: 'url(#grain)' }));
+}
+
+const buildList = $('#build-list');
+const SECS = {};
+function renderBuild(b, i) {
+  const live = b.status === 'live';
+  const best = h('span', { class: 'best', hidden: true });
+  const why = h('p', { class: 'why reveal', hidden: true, style: '--d:.25s' });
+  const next = h('span', { style: 'display:contents' });
   const runs = [b.built_with.running.length ? 'Runs on ' + b.built_with.running.join(', ') : '',
                 b.built_with.wired.length ? 'Wired for ' + b.built_with.wired.join(', ') + ' (live once keys go in)' : ''].filter(Boolean).join(' · ');
-  c.content.append(h('div', { class: 'wrap' },
-    kickerRow(b.kicker, h('span', { class: 'st' + (live ? ' live' : '') }, live ? '● Live' : 'Shipping soon')),
-    heading(c, emNodes(b.heading_html)),
-    h('p', { class: 'tagline' }, b.tagline),
-    h('ul', { class: 'stats' }, b.results.slice(0, 3).map(r => h('li', { class: 'stat' }, h('b', null, r.value), h('span', null, r.label)))),
-    why,
-    runs ? h('p', { class: 'runs' }, runs) : null,
-    h('div', { class: 'btns' },
-      h('button', { type: 'button', class: 'pbtn main', onclick: e => openCase(b, e.currentTarget) }, 'Open the case file'),
-      LINKS.filter(([k]) => isHttps(b.links[k])).map(([k, t]) => linkBtn(b.links[k], t, b.slug, k)),
-      next)));
-  c.update = () => {
+  const sec = h('section', { class: 'build', id: b.slug, 'aria-labelledby': 'h-' + b.slug, 'data-slug': b.slug },
+    h('div', { class: 'art reveal' },
+      h('div', { class: 'canvas' }, makeArt(b, i)),
+      h('div', { class: 'cap', 'aria-hidden': 'true' }, h('span', null, 'No. ' + pad2(i + 1)), h('span', null, b.tag))),
+    h('div', { class: 'btext' },
+      h('div', { class: 'krow reveal', style: '--d:.05s' }, h('span', { class: 'kicker' }, b.kicker),
+        h('span', { class: 'st' + (live ? ' live' : '') }, live ? '● Live' : 'Shipping soon'), best),
+      h('h3', { class: 'ch reveal', id: 'h-' + b.slug, tabindex: '-1', style: '--d:.1s' }, h('span', { class: 'name' }, `${b.name} · ${b.short}`), emNodes(b.heading_html)),
+      h('p', { class: 'tagline reveal', style: '--d:.15s' }, b.tagline),
+      h('ul', { class: 'stats reveal', style: '--d:.2s' }, b.results.slice(0, 3).map(r => h('li', { class: 'stat' }, h('b', null, r.value), h('span', null, r.label)))),
+      why,
+      runs ? h('p', { class: 'runs reveal', style: '--d:.28s' }, runs) : null,
+      h('div', { class: 'btns reveal', style: '--d:.32s' },
+        h('button', { type: 'button', class: 'pbtn main', onclick: e => openCase(b, e.currentTarget) }, 'Open the case file'),
+        LINKS.filter(([k]) => isHttps(b.links[k])).map(([k, t]) => linkBtn(b.links[k], t, b.slug, k)),
+        next)));
+  SECS[b.slug] = sec;
+  sec.update = () => {
+    const m = !!lens && lens.builds.includes(b.slug);
+    sec.classList.toggle('dim', !!lens && !m);
+    best.hidden = !m; best.textContent = m ? 'Best for ' + lens.label : '';
     const line = lens && b.why_for && b.why_for[lens.id];
     why.hidden = !line;
     why.replaceChildren(...(line ? [h('b', null, `Why it matters for ${lens.short}: `), line] : []));
     if (!lens) { next.replaceChildren(); return; }
     const idx = lens.builds.indexOf(b.slug), nx = idx === -1 ? lens.builds[0] : lens.builds[idx + 1];
     next.replaceChildren(nx
-      ? h('button', { type: 'button', class: 'pbtn next', onclick: () => pick(nx) }, `Next for ${lens.short}: ${BY[nx].name} →`)
-      : h('button', { type: 'button', class: 'pbtn next', onclick: () => pick('contact') }, 'Next: say hello →'));
+      ? h('button', { type: 'button', class: 'pbtn next', onclick: () => goTo(nx) }, `Next for ${lens.short}: ${BY[nx].name} ↓`)
+      : h('button', { type: 'button', class: 'pbtn next', onclick: () => goTo('contact') }, 'Next: say hello ↓'));
   };
+  return sec;
 }
-function renderAbout(c) {
-  c.content.append(h('div', { class: 'wrap' },
-    kickerRow(pad2(N - 1) + ' / ABOUT'),
-    heading(c, ['From first sale to ', h('em', null, 'scale'), '.']),
-    h('ul', { class: 'stats four' }, P.stats.map(s => h('li', { class: 'stat' }, h('b', null, s.value), h('span', null, s.label)))),
-    h('ul', { class: 'tl' }, P.timeline.map(t => h('li', null, h('span', { class: 'when' }, t.when),
-      h('span', null, h('b', null, t.org), ' · ' + t.role, h('span', { class: 'ln' }, t.line))))),
-    h('div', { class: 'btns' },
-      h('button', { type: 'button', class: 'pbtn main', onclick: e => openCV(e.currentTarget) }, 'Read the full CV'),
-      P.cv_pdf ? linkBtn(P.cv_pdf, 'Download PDF ↓', 'about', 'cv_pdf') : null)));
+B.forEach((b, i) => buildList.append(renderBuild(b, i)));
+const sel2 = h('select', { class: 'lens-select', id: 'lens-select-2', 'aria-label': "I'm hiring for" }, h('option', { value: '' }, 'Anything'));
+selects.push(sel2);
+$('#builds-sub').append(`${B.length} AI builds, each with real data, a plain baseline and its misses left in. `,
+  h('label', { class: 'hire' }, h('span', null, 'Order them for'), sel2));
+function orderBuilds() {
+  const order = lens ? [...lens.builds, ...B.map(b => b.slug).filter(s => !lens.builds.includes(s))] : B.map(b => b.slug);
+  order.forEach(s => buildList.append(SECS[s]));
 }
-function renderContact(c) {
-  const hd = heading(c, emNodes(P.contact_html));
-  c.content.append(h('div', { class: 'wrap' },
-    kickerRow(pad2(N) + ' / CONTACT'),
-    hd,
+
+/* ---------- 4. experience ---------- */
+$('#experience').append(
+  h('div', { class: 'sec-head', style: 'padding-top:10vh' }, h('h2', { class: 'sec-title', id: 'exp-title', tabindex: '-1' }, 'Experience')),
+  h('div', { class: 'exp-grid' },
+    h('div', { class: 'reveal' },
+      h('h3', { class: 'ch' }, 'From first sale to ', h('em', null, 'scale'), '.'),
+      h('ul', { class: 'estats' }, P.stats.map(s => h('li', null, h('b', null, s.value), h('span', null, s.label)))),
+      h('div', { class: 'btns' },
+        h('button', { type: 'button', class: 'pbtn main', onclick: e => openCV(e.currentTarget) }, 'Read the full CV'),
+        P.cv_pdf ? linkBtn(P.cv_pdf, 'Download PDF ↓', 'about', 'cv_pdf') : null,
+        h('button', { type: 'button', class: 'pbtn', onclick: e => openQuick(e.currentTarget) }, 'Quick view'))),
+    h('ol', { class: 'tl reveal', style: '--d:.15s' }, P.timeline.map(t => h('li', null, h('span', { class: 'when' }, t.when),
+      h('span', null, h('b', null, t.org), h('span', { class: 'role' }, t.role), h('span', { class: 'ln' }, t.line)))))),
+  h('ol', { class: 'how reveal', 'aria-label': 'How I work' }, P.how_i_work.map(x => h('li', null, h('b', null, x.t), h('span', null, x.d)))));
+
+/* ---------- 5. contact ---------- */
+const contactHead = h('h2', { class: 'ch', id: 'h-contact', tabindex: '-1' });
+$('#contact').append(
+  h('div', { class: 'reveal' },
+    contactHead,
     h('p', { class: 'lead' }, P.contact_line),
+    linkBtn('mailto:' + P.email, P.email, 'contact', 'email', 'mail'),
     h('div', { class: 'btns' },
-      linkBtn('mailto:' + P.email, P.email + ' ↗', 'contact', 'email', 'pbtn main mailpill'),
-      h('button', { type: 'button', class: 'pbtn', onclick: e => copyEmail(e.currentTarget) }, 'Copy email'),
+      h('button', { type: 'button', class: 'pbtn main', onclick: e => copyEmail(e.currentTarget) }, 'Copy email'),
       isHttps(P.linkedin) ? linkBtn(P.linkedin, 'LinkedIn ↗', 'contact', 'linkedin') : null,
       isHttps(P.cal_link) ? linkBtn(P.cal_link, 'Book 15 min ↗', 'contact', 'cal') : null,
+      h('button', { type: 'button', class: 'pbtn', onclick: e => openCV(e.currentTarget) }, 'CV'),
       P.cv_pdf ? linkBtn(P.cv_pdf, 'CV (PDF) ↓', 'contact', 'cv_pdf') : null),
-    h('p', { class: 'small' }, P.location_line)));
-  c.update = () => hd.replaceChildren(...emNodes(lens ? lens.contact_html : P.contact_html));
+    h('p', { class: 'small' }, P.location_line)),
+  h('nav', { class: 'foot', 'aria-label': 'Footer' },
+    linkBtn('mailto:' + P.email, 'Email', 'footer', 'email', ''),
+    isHttps(P.linkedin) ? linkBtn(P.linkedin, 'LinkedIn', 'footer', 'linkedin', '') : null,
+    h('button', { type: 'button', 'data-go': 'cv' }, 'CV'),
+    h('button', { type: 'button', 'data-go': 'quick' }, 'Quick view'),
+    h('a', { href: '#top', 'data-go': 'top' }, 'Back to the top')),
+  h('p', { class: 'copy' }, `© 2026 ${P.name}`));
+
+/* ---------- lens: one portfolio, five tailored links ---------- */
+P.lenses.forEach(l => selects.forEach(s => s.append(h('option', { value: l.id }, l.label))));
+function setLens(id, opts) {
+  opts = opts || {};
+  lens = P.lenses.find(l => l.id === id) || null;
+  selects.forEach(s => { s.value = lens ? lens.id : ''; });
+  updateHello();
+  Object.values(SECS).forEach(s => s.update());
+  orderBuilds();
+  contactHead.replaceChildren(...emNodes(lens ? lens.contact_html : P.contact_html));
+  if (opts.source !== 'init') setUrl({});
+  if (lens && opts.source !== 'init') track('lens_selected', { lens: lens.id, source: opts.source });
+  if (opts.source === 'nav' && lens && scrollY > innerHeight * .6) goTo(lens.builds[0]);
 }
+selects.forEach(s => s.addEventListener('change', () => setLens(s.value || null, { source: 'nav' })));
+function setUrl(o) {
+  const u = new URL(location.href);
+  if (lens) u.searchParams.set('lens', lens.id); else u.searchParams.delete('lens');
+  u.searchParams.delete('open');
+  if (o.hash !== undefined) u.hash = o.hash;
+  else if (u.hash.startsWith('#for-')) u.hash = '';
+  const next = u.pathname + u.search + u.hash;
+  if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', next);
+}
+
+/* ---------- navigation ---------- */
+function goTo(id, opts) {
+  opts = opts || {};
+  id = ALIAS[id] || id;
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.scrollIntoView({ behavior: reduced || opts.instant ? 'auto' : 'smooth', block: 'start' });
+  setUrl({ hash: id === 'top' ? '' : id });
+  if (opts.focus !== false) {
+    const hd = id === 'top' ? $('#hello-title') : el.querySelector('h2[tabindex], h3[tabindex]');
+    if (hd) hd.focus({ preventScroll: true });
+  }
+}
+document.addEventListener('click', e => {
+  const go = e.target.closest('[data-go]');
+  if (go) {
+    e.preventDefault();
+    const g = go.dataset.go;
+    if (g === 'quick') openQuick(go);
+    else if (g === 'cv') openCV(go);
+    else if (g === 'work') goTo(lens ? lens.builds[0] : 'builds');
+    else goTo(g);
+    return;
+  }
+  const a = e.target.closest('a[data-kind]');
+  if (a) track('link_clicked', { slug: a.dataset.slug, kind: a.dataset.kind });
+});
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return; // dialogs close themselves
+  if (quick.classList.contains('open')) closeQuick();
+});
+const talk = $('#talk');
+talk.href = 'mailto:' + P.email; talk.dataset.slug = 'nav'; talk.dataset.kind = 'email';
 
 /* ---------- case files (bill of lading) and the CV ---------- */
 function iso6346(owner, serial) {
@@ -1071,15 +1076,15 @@ const sec = (title, ...kids) => h('section', { class: 'psec' }, h('h3', null, ti
 const caseDlg = $('#case-dlg'), cvDlg = $('#cv-dlg');
 let opener = null;
 function openCase(b, from) {
-  const live = b.status === 'live', code = iso6346('HSNU', '2026' + pad2(B.indexOf(b) + 1));
+  const live = b.status === 'live', n = B.indexOf(b) + 1, code = iso6346('HSNU', '2026' + pad2(n));
   const links = LINKS.filter(([k]) => isHttps(b.links[k]));
   $('#case-paper').replaceChildren(
     h('button', { type: 'button', class: 'x', 'aria-label': 'Close case file', onclick: () => caseDlg.close() }, '✕'),
-    h('div', { class: 'bol-head' }, h('span', null, 'Bill of lading · case file'), h('span', null, 'Build ' + pad2(B.indexOf(b) + 1) + ' of ' + pad2(B.length))),
+    h('div', { class: 'bol-head' }, h('span', null, 'Case file'), h('span', null, 'Build ' + pad2(n) + ' of ' + pad2(B.length))),
     h('div', { class: 'stamp' + (live ? '' : ' ship'), 'aria-hidden': 'true' }, live ? 'LIVE' : 'SHIPPING SOON'),
     h('h2', { class: 'p-title', id: 'case-title' }, b.name, h('span', null, ' · ' + b.short)),
     h('p', { class: 'p-kick' }, b.kicker, live ? ' · Live' : ' · Shipping soon'),
-    h('div', { class: 'fields' }, field('Shipper', P.name), field('Container no.', code, true), field('Cargo', b.sector), field('Data', b.dataset)),
+    h('div', { class: 'fields' }, field('Built by', P.name), field('File no.', code, true), field('Sector', b.sector), field('Data', b.dataset)),
     sec('The problem', h('p', null, b.problem)),
     sec('What it does', h('ul', null, b.what_it_does.map(t => h('li', null, t)))),
     sec('Results',
@@ -1118,10 +1123,7 @@ function buildCV() {
   $('#cv-paper').replaceChildren(
     h('button', { type: 'button', class: 'x', 'aria-label': 'Close CV', onclick: () => cvDlg.close() }, '✕'),
     h('div', { class: 'bol-head' }, h('span', null, 'Curriculum vitae'), h('span', null, P.location_line)),
-    h('div', { class: 'cv-head' },
-      h('h2', { id: 'cv-title' }, P.name),
-      h('p', { class: 'hl' }, P.headline),
-      h('p', { class: 'pitch' }, P.pitch)),
+    h('div', { class: 'cv-head' }, h('h2', { id: 'cv-title' }, P.name), h('p', { class: 'hl' }, P.headline), h('p', { class: 'pitch' }, P.pitch)),
     h('div', { class: 'cv-actions' },
       linkBtn('mailto:' + P.email, P.email, 'cv', 'email', 'ppbtn main'),
       h('button', { type: 'button', class: 'ppbtn', onclick: e => copyEmail(e.currentTarget) }, 'Copy email'),
@@ -1166,18 +1168,18 @@ async function copyEmail(btn) {
 }
 
 /* ---------- quick view ---------- */
-const quick = $('#quick'), site = $('#site');
+const quick = $('#quick'), site = $('#site'), chrome = $('#chrome');
 let quickFrom = null;
 function openQuick(from) {
   if (quick.classList.contains('open')) return;
   quickFrom = from || document.activeElement;
-  quick.classList.add('open'); site.inert = true; document.body.style.overflow = 'hidden';
+  quick.classList.add('open'); site.inert = true; chrome.inert = true; document.body.style.overflow = 'hidden';
   quick.scrollTop = 0; $('#q-title').focus({ preventScroll: true });
   track('quick_view_opened', {});
 }
 function closeQuick() {
   if (!quick.classList.contains('open')) return;
-  quick.classList.remove('open'); site.inert = false; document.body.style.overflow = '';
+  quick.classList.remove('open'); site.inert = false; chrome.inert = false; document.body.style.overflow = '';
   const u = new URL(location.href); u.searchParams.delete('view');
   if (u.hash === '#quick') u.hash = '';
   history.replaceState(history.state, '', (u.pathname.replace(/\/quick\/?$/, '/') || '/') + u.search + u.hash);
@@ -1186,60 +1188,62 @@ function closeQuick() {
 $$('[data-quick-close]').forEach(b => b.addEventListener('click', closeQuick));
 $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
 
-/* ---------- nav, links, keys ---------- */
-document.addEventListener('click', e => {
-  const go = e.target.closest('[data-go]');
-  if (go) {
-    e.preventDefault();
-    const g = go.dataset.go;
-    if (g === 'quick') openQuick(go);
-    else if (g === 'cv') openCV(go);
-    else if (g === 'work') pick(lens ? lens.builds[0] : B[0].slug);
-    else pick(g);
-    return;
+/* ---------- scroll engine: sticky sections driven by scroll progress ---------- */
+const intro = $('#top'), introPin = $('#intro-pin'), hello = $('#hello'), dock = $('#dock'), prog = $('#progress');
+const seen = new Set();
+const io = new IntersectionObserver(entries => {
+  for (const en of entries) {
+    if (en.intersectionRatio > .12) en.target.classList.add('in');
+    const slug = en.target.dataset.slug;
+    if (slug && en.intersectionRatio >= .45 && !seen.has(slug)) { seen.add(slug); track('container_opened', { slug }); }
   }
-  const a = e.target.closest('a[data-kind]');
-  if (a) track('link_clicked', { slug: a.dataset.slug, kind: a.dataset.kind });
-});
-select.addEventListener('change', () => setLens(select.value || null, { source: 'nav' }));
-document.addEventListener('keydown', e => {
-  if (e.key !== 'Escape') return;
-  if (document.querySelector('dialog[open]')) return; // the dialog closes itself; don't also go home
-  if (quick.classList.contains('open')) { closeQuick(); return; }
-  pick('portfolio');
-});
-const talk = $('#talk');
-talk.href = 'mailto:' + P.email; talk.dataset.slug = 'nav'; talk.dataset.kind = 'email';
-
-/* ---------- depot line + logo ---------- */
-$('#depot').append(`${P.first_name.toUpperCase()}'S PORT · `, h('b', null, `${N} CONTAINERS`), ' · BENGALURU ⇄ DUBAI · 2026');
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLogo); else fitLogo();
-function fitLogo() {
-  const svg = $('#logo-svg'), t = svg.querySelector('text');
-  try { const bb = t.getBBox(); svg.setAttribute('viewBox', `${bb.x - 7} ${bb.y - 4} ${bb.width + 14} ${bb.height + 8}`); } catch (_) {}
+}, { threshold: [0, .12, .45] });
+[...Object.values(SECS), $('#experience'), $('#contact')].forEach(el => io.observe(el));
+let ticking = false;
+function frame() {
+  ticking = false;
+  const vh = innerHeight;
+  if (!reduced) {
+    const ir = intro.getBoundingClientRect();
+    const ip = clamp(-ir.top / Math.max(1, ir.height - vh), 0, 1);
+    introPin.style.setProperty('--p', ip.toFixed(4));
+    hello.classList.toggle('gone', ip > .42);
+  }
+  if (!staticTunnel) {
+    const tr = tunnelSec.getBoundingClientRect();
+    if (tr.bottom > -50 && tr.top < vh + 50) updateTunnel(clamp(-tr.top / Math.max(1, tr.height - vh), 0, 1));
+  }
+  for (const s of Object.values(SECS)) {
+    const r = s.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < vh) s.style.setProperty('--bp', clamp((vh - r.top) / (vh + r.height), 0, 1).toFixed(3));
+  }
+  const max = document.documentElement.scrollHeight - vh;
+  prog.style.setProperty('--prog', max > 0 ? clamp(scrollY / max, 0, 1).toFixed(4) : 0);
+  dock.classList.toggle('on', scrollY > vh * 1.05);
 }
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+addEventListener('scroll', onScroll, { passive: true });
+addEventListener('resize', () => { layoutTunnel(); onScroll(); });
 
 /* ---------- boot ---------- */
-CONT.forEach(makeBox);
-renderHello(BY.portfolio);
-B.forEach(b => renderBuild(BY[b.slug]));
-renderAbout(BY.about);
-renderContact(BY.contact);
 buildCV();
-
-measure();
 const hash = decodeURIComponent(location.hash.slice(1));
 let startLens = params.get('lens'), startOpen = params.get('open');
 const startQuick = params.get('view') === 'quick' || hash === 'quick' || /\/quick\/?$/.test(location.pathname);
 if (hash.startsWith('for-')) startLens = hash.slice(4);
-else if (BY[ALIAS[hash] || hash]) startOpen = startOpen || hash;
+else if (hash && hash !== 'quick') startOpen = startOpen || hash;
 setLens(P.lenses.some(l => l.id === startLens) ? startLens : null, { source: 'init' });
 if (lens) track('lens_selected', { lens: lens.id, source: 'url' });
-relayout();
-let rq = 0;
-addEventListener('resize', () => { cancelAnimationFrame(rq); rq = requestAnimationFrame(relayout); });
+if (startLens && !startOpen && location.hash.startsWith('#for-')) setUrl({});
+layoutTunnel();
+frame();
+const target = startOpen && document.getElementById(ALIAS[startOpen] || startOpen) ? (ALIAS[startOpen] || startOpen) : null;
+if (target) {
+  const jump = () => goTo(target, { instant: true, focus: false });
+  jump();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(jump);
+}
 if (startQuick) openQuick();
-setTimeout(() => pick(BY[ALIAS[startOpen] || startOpen] ? startOpen : 'portfolio', { focus: false }), reduced ? 0 : 500);
 })();
 </script>
 </body>

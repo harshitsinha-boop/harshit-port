@@ -24,8 +24,12 @@ One-page hiring portfolio: plain HTML, CSS and vanilla JS in `index.html`, conte
   `README.md` / `evals/REPORT.md`.
 
 ## Page rules worth keeping
-- Container sizes animate through registered `@property` lengths, never `scale()`.
-- No `opacity`, `filter` or `overflow: hidden` on any element with `transform-style: preserve-3d`
-  (it flattens the 3D); apply them to leaf faces only.
+- The sky intro and the word tunnel are `position: sticky` pins. Never put `overflow: hidden` / `auto` on
+  `html`, `body` or any ancestor of a pin (it makes a scroll container and sticky stops working); use
+  `overflow-x: clip`.
+- Tunnel words keep `transform-origin: 0 0` (the `translate(-50%,-50%)` at the end of their transform
+  centres them); no `opacity`, `filter` or `overflow` on `.corridor` (it is `preserve-3d`), only on words.
+- Build art is generated SVG from each build's validated hex colours; no third-party images.
+- `prefers-reduced-motion` turns the pins off and shows the tunnel words as a static list.
 - All data reaches the DOM as text (`textContent` / escaped strings); only `<em>` is honoured in `*_html` fields.
 - Check 1440×900, 1280×720, 768×1024 and 390×844 in a browser after layout changes.

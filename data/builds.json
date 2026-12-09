@@ -110,7 +110,7 @@
       "growth": "Growth stalls when the hero SKU is out of stock: ShelfSense says which ones will run out and when, and what a promo or festival will do to them.",
       "ai": "Forecasting and optimisation first, LLM last: the AI only phrases numbers the planner computed, and every number in AI text is checked against the tables."
     },
-    "links": { "live": "https://shelfsense-harshit-a8cf.vercel.app", "github": "https://github.com/harshitsinha-boop/shelfsense", "video": "", "how": "https://shelfsense-harshit-a8cf.vercel.app/how-it-works" }
+    "links": { "live": "https://shelfsense-harshit-a8cf.vercel.app", "github": "https://github.com/harshitsinha-boop/shelfsense", "demo": "https://raw.githubusercontent.com/harshitsinha-boop/shelfsense/main/docs/demo.gif", "video": "", "how": "https://shelfsense-harshit-a8cf.vercel.app/how-it-works" }
   },
   {
     "slug": "flywheel",

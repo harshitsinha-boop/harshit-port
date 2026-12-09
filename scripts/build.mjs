@@ -88,7 +88,7 @@ if (builds) {
     if (!b.built_with || !Array.isArray(b.built_with.running) || !Array.isArray(b.built_with.wired)) err(`${W}: built_with needs "running" and "wired" lists`);
     if (!b.links || typeof b.links !== 'object') err(`${W}: "links" is missing`);
     else {
-      for (const k of ['live', 'github', 'video', 'how']) link(b.links[k], `${W} links.${k}`);
+      for (const k of ['live', 'github', 'demo', 'video', 'how']) link(b.links[k], `${W} links.${k}`);
       if (b.status === 'live' && !isStr(b.links.live)) err(`${W}: status is "live" but links.live is empty`);
     }
   });
@@ -117,7 +117,7 @@ const em = s => esc(s).replace(/&lt;em&gt;(.*?)&lt;\/em&gt;/g, '<em>$1</em>');
 const strip = s => String(s ?? '').replace(/<\/?em>/g, '');
 const ext = href => /^https:/.test(href) ? ' target="_blank" rel="noopener"' : '';
 const a = (href, text, cls, slug, kind) => `<a class="${cls}" href="${esc(href)}"${ext(href)} data-slug="${esc(slug)}" data-kind="${esc(kind)}">${esc(text)}</a>`;
-const LINKS = [['live', 'Live demo ↗'], ['github', 'GitHub ↗'], ['video', '2-min video ↗'], ['how', 'How it works ↗']];
+const LINKS = [['live', 'Live demo ↗'], ['github', 'GitHub ↗'], ['demo', 'Demo GIF ↗'], ['video', '2-min video ↗'], ['how', 'How it works ↗']];
 
 function renderQuick(p, bs) {
   const contact = [

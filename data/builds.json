@@ -138,7 +138,7 @@
       { "value": "84.4%", "label": "review-sentiment agreement with star ratings (1,534 reviews)" },
       { "value": "65.8%", "label": "lead-to-win AUC from first-contact data only (61.9% source-only)" }
     ],
-    "results_note": "From npm run eval (evals/REPORT.md). Three targets were missed, and they stay in.",
+    "results_note": "From npm run eval (evals/REPORT.md). Five targets were missed, and they stay in.",
     "results_full": [
       { "metric": "Lead → won AUC (time split, first-contact fields only)", "result": "65.8%", "baseline": "Origin only 61.9%", "target": "≥ 60%", "pass": true },
       { "metric": "Won → activated AUC", "result": "61.1%", "baseline": "50%", "target": "≥ 70%", "pass": false },
@@ -147,16 +147,18 @@
       { "metric": "False-alarm rate of that rule", "result": "20.6%", "baseline": "", "target": "≤ 25%", "pass": true },
       { "metric": "Review sentiment agrees with stars (xlm-roberta, 1,534 reviews)", "result": "84.4%", "baseline": "", "target": "≥ 80%", "pass": true },
       { "metric": "Routing: observed activation, recommended rep vs others", "result": "−4.8 pts (n = 15 vs 210)", "baseline": "", "target": "≥ 0", "pass": false },
-      { "metric": "Drafts using only that lead's facts (30 drafts)", "result": "100%", "baseline": "", "target": "100%", "pass": true }
+      { "metric": "Drafts using only that lead's facts (30 live Gemini drafts)", "result": "97%", "baseline": "", "target": "100%", "pass": false },
+      { "metric": "LLM judge: personalisation, clarity, CTA (30 drafts)", "result": "3.23 / 5", "baseline": "", "target": "≥ 4 / 5", "pass": false }
     ],
     "misses": [
       "The activation model is weak (AUC 61.1% against a 70% target): only a modest step up from the base rate.",
       "Rep routing is a hypothesis, not a result: the one outcome check goes the other way on a tiny sample (−4.8 points, n = 15). Treat it as an A/B test.",
+      "Live Gemini outreach misses its own checks: 97% of drafts use only the lead's facts (target 100%) and the model judge averages 3.23 / 5 (target 4).",
       "Only 45% of won deals appear in the public orders sample, so activation is a floor. Outreach goes to my own phone and inbox, standing in for partners."
     ],
     "built_with": {
       "running": ["Next.js on Vercel", "Neon Postgres", "scikit-learn", "xlm-roberta sentiment", "Vercel Cron"],
-      "wired": ["Gemini", "WhatsApp Cloud API", "Resend email", "Slack", "Langfuse"]
+      "wired": ["Gemini", "Langfuse"]
     },
     "dataset": "Olist Marketing Funnel (8,000 leads, 842 deals) + Brazilian E-Commerce orders & reviews",
     "why_for": {
